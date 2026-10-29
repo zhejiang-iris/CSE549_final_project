@@ -19,3 +19,24 @@ backup/
 *_backup/
 *backup.json
 slurm_*
+
+# Python
+*.py[cod]
+.pytest_cache/
+
+# Virtual environment
+.venv/
+venv/
+
+# Downloaded datasets
+intent/data/IntentGrasp/
+intent/data/intent_grasp/
+
+# Generated processed datasets
+intent/data/processed/
+
+# Trained models and evaluation artifacts
+intent/artifacts/
+
+# Hugging Face caches
+.cache/
