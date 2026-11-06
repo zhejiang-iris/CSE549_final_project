@@ -12,7 +12,7 @@ build/
 data/
 logs/
 figures/
-results/
+intent/results/*
 wandb/
 ckpt/
 backup/
@@ -41,3 +41,6 @@ intent/artifacts/
 
 # Hugging Face caches
 .cache/
+
+# include
+!intent/results/generate_model_summary.py
