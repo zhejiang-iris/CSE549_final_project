@@ -19,7 +19,7 @@ backup/
 *_backup/
 *backup.json
 slurm_*
-scripts/
+# scripts/
 
 # Python
 *.py[cod]
