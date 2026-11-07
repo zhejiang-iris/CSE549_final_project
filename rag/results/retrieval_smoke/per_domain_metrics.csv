@@ -1,0 +1,17 @@
+method,domain,recall@10,mrr@10,map@10,hit_rate@10,retrieval_seconds
+bm25,annuities,1.0,1.0,1.0,1.0,0.011334541253745556
+bm25,auto-insurance,0.0,0.0,0.0,0.0,0.0337489303201437
+bm25,health-insurance,0.5,0.5,0.5,0.5,0.023861437337473035
+bm25,home-insurance,0.0,0.0,0.0,0.0,0.023401847419639427
+bm25,life-insurance,0.65,0.3952380952380953,0.31845238095238093,0.8,0.025776191893965007
+bm25,long-term-care-insurance,1.0,0.5,0.5,1.0,0.02105829119682312
+bm25,medicare-insurance,0.25,0.25,0.1875,0.25,0.017579635372385383
+bm25,retirement-plans,0.0,0.0,0.0,0.0,0.020865333266556263
+random,annuities,0.0,0.0,0.0,0.0,4.924973472952843e-05
+random,auto-insurance,0.0,0.0,0.0,0.0,6.602797657251358e-05
+random,health-insurance,0.0,0.0,0.0,0.0,6.256252527236938e-05
+random,home-insurance,0.0,0.0,0.0,0.0,5.315244197845459e-05
+random,life-insurance,0.0,0.0,0.0,0.0,5.573341622948647e-05
+random,long-term-care-insurance,0.0,0.0,0.0,0.0,6.479164585471153e-05
+random,medicare-insurance,0.0,0.0,0.0,0.0,5.839543882757425e-05
+random,retirement-plans,0.0,0.0,0.0,0.0,7.200008258223534e-05

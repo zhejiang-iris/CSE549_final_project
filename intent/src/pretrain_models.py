@@ -11,11 +11,13 @@ import argparse
 import datasets
 from datasets import Dataset
 
-from transformers import AutoTokenizer, AutoModelForSequenceClassification, TrainingArguments, Trainer, DataCollatorWithPadding, EarlyStoppingCallback
+from transformers import AutoTokenizer, AutoModelForSequenceClassification, TrainingArguments, Trainer, DataCollatorWithPadding, EarlyStoppingCallback, set_seed
 
 from sklearn.model_selection import train_test_split
 from sklearn.preprocessing import LabelEncoder
 from sklearn.metrics import accuracy_score, precision_recall_fscore_support, f1_score
+
+import json
 
 
 # 1. Configuration
@@ -31,6 +33,7 @@ args = parse_args()
 MODEL_NAME = args.model_name
 MODEL_TAG = MODEL_NAME.replace("/", "_")
 SEED = 42
+set_seed(SEED)
 
 # Intent Classification Config
 FOCAL_GAMMA = 1.8
@@ -197,3 +200,16 @@ with torch.no_grad():
 test_set_output = test_set.reset_index(drop=True)
 test_set_output["predicted_intent"] = intent_types
 test_set_output.to_csv(f"./results/{MODEL_TAG}/test_set_{MODEL_TAG}.csv", index=False)
+
+artifact_dir = Path(f"./results/{MODEL_TAG}/final_model")
+artifact_dir.mkdir(parents=True, exist_ok=True)
+
+trainer_intent.save_model(str(artifact_dir))
+tokenizer.save_pretrained(str(artifact_dir))
+
+(artifact_dir / "intent_labels.json").write_text(
+    json.dumps(intent_label_encoder.classes_.tolist(), indent=2),
+    encoding="utf-8",
+)
+
+np.save(artifact_dir / "class_offsets.npy", best_th)
