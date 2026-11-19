@@ -17,8 +17,8 @@ ckpt/
 backup/
 *_backup/
 *backup.json
-slurm_*
 # scripts/
+pretrain_*.sbatch
 
 # Python
 *.py[cod]

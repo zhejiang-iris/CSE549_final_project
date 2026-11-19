@@ -14,7 +14,7 @@ def main():
     for path in files:
         df = pd.read_csv(path)
 
-        truth = df["INTENT_NAME"]
+        truth = df["label"]
         prediction = df["predicted_intent"]
         labels = sorted(truth.unique())
 
