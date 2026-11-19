@@ -9,7 +9,6 @@ __pycache__/
 *.egg
 *.log
 build/
-data/
 logs/
 figures/
 intent/results/*
@@ -32,6 +31,8 @@ venv/
 # Downloaded datasets
 intent/data/IntentGrasp/
 intent/data/intent_grasp/
+intent/data/bitext_insurance/
+intent/data/insurance_intent.csv
 
 # Generated processed datasets
 intent/data/processed/
