@@ -32,7 +32,7 @@ def parse_args() -> argparse.Namespace:
 args = parse_args()
 MODEL_NAME = args.model_name
 MODEL_TAG = MODEL_NAME.replace("/", "_")
-SEED = 42
+SEED = 549
 set_seed(SEED)
 
 # Intent Classification Config
@@ -42,29 +42,30 @@ TH_GRID = np.linspace(0.2, 0.8, 25)
 
 
 # 2. Data Preparing
-DATA_DIR = (Path(__file__).resolve().parents[1] / "data/intent_grasp/raw_data/acid")
-train_set = pd.read_csv(DATA_DIR  / "train.csv")
-test_set = pd.read_csv(DATA_DIR  / "test.csv")
+dataset = pd.read_csv(Path(__file__).resolve().parents[1] / "data/insurance_intent.csv")
 
-# Intent Classification Data
-df_intent = train_set.copy().reset_index(drop=True)
+# Train : Val : Test = 70 : 10 : 20
+train_val_set, test_set = train_test_split(dataset, test_size=0.2, random_state=SEED, stratify=dataset["label"])
+
+# Train Data
+df_train_val = train_val_set.copy().reset_index(drop=True)
 intent_label_encoder = LabelEncoder()
-df_intent["labels"] = intent_label_encoder.fit_transform(df_intent["INTENT_NAME"])
-train_intent_df, eval_intent_df = train_test_split(df_intent, test_size=0.1, random_state=SEED, stratify=df_intent["labels"])
+df_train_val["labels"] = intent_label_encoder.fit_transform(df_train_val["label"])
+train_intent_df, eval_intent_df = train_test_split(df_train_val, test_size= 0.1 / 0.8, random_state=SEED, stratify=df_train_val["labels"])
 
 # Test Data
-test_df = test_set[["UTTERANCES"]].reset_index(drop=True)
+test_df = test_set[["utterance"]].reset_index(drop=True)
 
 # 3. Data Processing
 tokenizer = AutoTokenizer.from_pretrained(MODEL_NAME)
 data_collator = DataCollatorWithPadding(tokenizer=tokenizer)
 
 def tok_fn(example):
-    return tokenizer(example["UTTERANCES"], truncation=True, padding=False, max_length=256)
+    return tokenizer(example["utterance"], truncation=True, padding=False, max_length=512)
 
 def build_ds(df, with_labels):
     if with_labels:
-        ds = Dataset.from_pandas(df[["UTTERANCES", "labels"]])
+        ds = Dataset.from_pandas(df[["utterance", "labels"]])
         ds = ds.map(tok_fn, batched=True, desc="tokenize")
 
         keep_col = ["input_ids", "attention_mask", "token_type_ids", "labels"]
@@ -76,7 +77,7 @@ def build_ds(df, with_labels):
         ds = ds.cast_column("labels", datasets.Value("int64"))
 
     else:
-        ds = Dataset.from_pandas(df[["UTTERANCES"]])
+        ds = Dataset.from_pandas(df[["utterance"]])
         ds = ds.map(tok_fn, batched=True, desc="tokenize")
 
         keep_col = ["input_ids", "attention_mask", "token_type_ids"]
