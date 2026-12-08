@@ -191,6 +191,13 @@ def main():
         choices=["dev", "test"],
         default="dev",
     )
+
+    parser.add_argument(
+        "--queries-file",
+        type=Path,
+        help="Optional fixed evaluation query JSONL file.",
+    )
+
     parser.add_argument("--output-dir", type=Path, required=True)
     parser.add_argument("--k", type=int, default=10)
     parser.add_argument("--seed", type=int, default=42)
@@ -219,7 +226,16 @@ def main():
         )
 
     corpus_path = args.data_dir / "corpus.jsonl"
-    query_path = args.data_dir / f"{args.split}_queries.jsonl"
+    query_path = (
+        args.queries_file
+        if args.queries_file is not None
+        else args.data_dir / f"{args.split}_queries.jsonl"
+    )
+
+    if args.queries_file is not None and args.limit is not None:
+        parser.error(
+            "Do not use --limit with a fixed evaluation query file."
+        )
 
     corpus = load_jsonl(corpus_path)
     queries = load_jsonl(query_path)
@@ -293,6 +309,7 @@ def main():
         "retrieval_inputs": "question text only",
         "corpus_sha256": sha256_file(corpus_path),
         "query_file_sha256": sha256_file(query_path),
+        "evaluation_queries_file": str(query_path),
     }
 
     (args.output_dir / "config.json").write_text(
