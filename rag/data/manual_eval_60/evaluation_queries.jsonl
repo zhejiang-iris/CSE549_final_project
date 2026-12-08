@@ -1,0 +1,60 @@
+{"query_id": "test_01253", "text": "What Is The Best Medicare Advantage Plan In New York?", "domain": "medicare-insurance", "split": "test", "relevant_doc_ids": ["26298"]}
+{"query_id": "test_01987", "text": "How Can I Make Sure That I Don't Run Out Of Money In Retirement?", "domain": "retirement-plans", "split": "test", "relevant_doc_ids": ["7297", "22048"]}
+{"query_id": "test_01671", "text": "Will Medicare Premiums Rise In 2014?", "domain": "medicare-insurance", "split": "test", "relevant_doc_ids": ["22079"]}
+{"query_id": "test_01499", "text": "How Long Does Universal Life Insurance Last?", "domain": "life-insurance", "split": "test", "relevant_doc_ids": ["21761", "23533"]}
+{"query_id": "test_00399", "text": "Does Homeowners Insurance Cover Earth Movement?", "domain": "home-insurance", "split": "test", "relevant_doc_ids": ["16596"]}
+{"query_id": "test_01534", "text": "Is Life Insurance Ever Deductible?", "domain": "life-insurance", "split": "test", "relevant_doc_ids": ["9851", "8183", "21380"]}
+{"query_id": "test_00933", "text": "How To Use PPO Health Insurance?", "domain": "health-insurance", "split": "test", "relevant_doc_ids": ["10777"]}
+{"query_id": "test_00918", "text": "Is Plastic Surgery Covered By Health Insurance?", "domain": "health-insurance", "split": "test", "relevant_doc_ids": ["8921"]}
+{"query_id": "test_01564", "text": "Do Fixed Annuities Have A Death Benefit?", "domain": "annuities", "split": "test", "relevant_doc_ids": ["17772"]}
+{"query_id": "test_01700", "text": "Does Auto Insurance Cover Hit And Run?", "domain": "auto-insurance", "split": "test", "relevant_doc_ids": ["11082"]}
+{"query_id": "test_01967", "text": "Does My Husband Have To Be On My Auto Insurance If He Doesn't Drive The Car?", "domain": "auto-insurance", "split": "test", "relevant_doc_ids": ["1482", "18085"]}
+{"query_id": "test_00635", "text": "How To Qualify For Long Term Disability Insurance?", "domain": "disability-insurance", "split": "test", "relevant_doc_ids": ["15193", "15041"]}
+{"query_id": "test_01615", "text": "Can Homeowners Insurance Be Reinstated?", "domain": "home-insurance", "split": "test", "relevant_doc_ids": ["14071"]}
+{"query_id": "test_01575", "text": "Who Are The Major Health Insurance Companies?", "domain": "health-insurance", "split": "test", "relevant_doc_ids": ["11585"]}
+{"query_id": "test_01194", "text": "Who Is The Guarantor On Health Insurance?", "domain": "health-insurance", "split": "test", "relevant_doc_ids": ["22210"]}
+{"query_id": "test_01649", "text": "How Do I Know If I Need Medigap Insurance?", "domain": "medicare-insurance", "split": "test", "relevant_doc_ids": ["18949"]}
+{"query_id": "test_01503", "text": "Is Life Insurance Cash Value Protected From Creditors In Colorado?", "domain": "life-insurance", "split": "test", "relevant_doc_ids": ["12432", "12121"]}
+{"query_id": "test_00673", "text": "How Much Does Guaranteed Life Insurance Cost?", "domain": "life-insurance", "split": "test", "relevant_doc_ids": ["557"]}
+{"query_id": "test_01281", "text": "How Are Annuity Gains Taxed?", "domain": "annuities", "split": "test", "relevant_doc_ids": ["10596", "19977", "9768", "20975"]}
+{"query_id": "test_00915", "text": "Is VGLI Term Life Insurance?", "domain": "life-insurance", "split": "test", "relevant_doc_ids": ["3071"]}
+{"query_id": "test_01634", "text": "What Is The Difference Between Life Insurance And Critical Illness Cover?", "domain": "critical-illness-insurance", "split": "test", "relevant_doc_ids": ["5458", "10741"]}
+{"query_id": "test_01347", "text": "Does State Farm Offer Long Term Care Insurance?", "domain": "long-term-care-insurance", "split": "test", "relevant_doc_ids": ["1627"]}
+{"query_id": "test_01365", "text": "Can You Take Life Insurance Out On Anyone?", "domain": "life-insurance", "split": "test", "relevant_doc_ids": ["11483", "13826"]}
+{"query_id": "test_00500", "text": "Can You Have Long Term Care Insurance And Medicaid?", "domain": "long-term-care-insurance", "split": "test", "relevant_doc_ids": ["4807"]}
+{"query_id": "test_01153", "text": "Is Long Term Care Insurance A Good Idea?", "domain": "long-term-care-insurance", "split": "test", "relevant_doc_ids": ["13438"]}
+{"query_id": "test_01268", "text": "How Much Does Apartment Renters Insurance Cost?", "domain": "renters-insurance", "split": "test", "relevant_doc_ids": ["5983"]}
+{"query_id": "test_00843", "text": "Can I Get Life Insurance If I Have Lung Cancer?", "domain": "life-insurance", "split": "test", "relevant_doc_ids": ["18996", "14629"]}
+{"query_id": "test_00753", "text": "What Is FIO In Disability Insurance?", "domain": "disability-insurance", "split": "test", "relevant_doc_ids": ["13141"]}
+{"query_id": "test_01838", "text": "What License Is Needed To Sell Variable Life Insurance?", "domain": "life-insurance", "split": "test", "relevant_doc_ids": ["11266"]}
+{"query_id": "test_01098", "text": "I Am Disabled When Do I Get Medicare?", "domain": "medicare-insurance", "split": "test", "relevant_doc_ids": ["16078"]}
+{"query_id": "test_00994", "text": "Which Life Insurance Is Best?", "domain": "life-insurance", "split": "test", "relevant_doc_ids": ["643", "11402", "7492", "26145"]}
+{"query_id": "test_01405", "text": "How Does Type Of Car Affect Insurance?", "domain": "auto-insurance", "split": "test", "relevant_doc_ids": ["15083", "1982"]}
+{"query_id": "test_00192", "text": "Does State Farm Auto Insurance Cover Rental Cars?", "domain": "auto-insurance", "split": "test", "relevant_doc_ids": ["23076"]}
+{"query_id": "test_01305", "text": "Does Renters Insurance Cover Loss Of Food?", "domain": "renters-insurance", "split": "test", "relevant_doc_ids": ["23847"]}
+{"query_id": "test_01662", "text": "When Should You Get Renters Insurance?", "domain": "renters-insurance", "split": "test", "relevant_doc_ids": ["10155"]}
+{"query_id": "test_00542", "text": "Can I Have Medicare And Medicaid?", "domain": "medicare-insurance", "split": "test", "relevant_doc_ids": ["20168"]}
+{"query_id": "test_00334", "text": "What Does Annuity Due Mean?", "domain": "annuities", "split": "test", "relevant_doc_ids": ["1496", "4011", "4136"]}
+{"query_id": "test_00903", "text": "How Does Disability Insurance Protect You?", "domain": "disability-insurance", "split": "test", "relevant_doc_ids": ["26325", "6376"]}
+{"query_id": "test_01479", "text": "Does Home Insurance Cover Plumbing?", "domain": "home-insurance", "split": "test", "relevant_doc_ids": ["14219", "12147"]}
+{"query_id": "test_00176", "text": "What Does Medicare Voucher System Mean?", "domain": "medicare-insurance", "split": "test", "relevant_doc_ids": ["8817"]}
+{"query_id": "test_01452", "text": "Is A Psychologist Covered By Health Insurance?", "domain": "health-insurance", "split": "test", "relevant_doc_ids": ["24700"]}
+{"query_id": "test_00654", "text": "What Happens To A Life Insurance Policy With No Beneficiary?", "domain": "life-insurance", "split": "test", "relevant_doc_ids": ["17319"]}
+{"query_id": "test_01320", "text": "Who Has The Cheapest Home Insurance?", "domain": "home-insurance", "split": "test", "relevant_doc_ids": ["5479", "26980"]}
+{"query_id": "test_00467", "text": "How To Get Cheap Car Insurance At 17?", "domain": "auto-insurance", "split": "test", "relevant_doc_ids": ["24939", "26533"]}
+{"query_id": "test_00839", "text": "How Can I Join A Group Health Insurance Plan?", "domain": "health-insurance", "split": "test", "relevant_doc_ids": ["17042"]}
+{"query_id": "test_01467", "text": "Will Medicare Pay For Non Emergency Transportation?", "domain": "medicare-insurance", "split": "test", "relevant_doc_ids": ["3955"]}
+{"query_id": "test_00229", "text": "How To Claim On Renters Insurance?", "domain": "renters-insurance", "split": "test", "relevant_doc_ids": ["10707"]}
+{"query_id": "test_01702", "text": "What Does A Retirement Plan Administrator Do?", "domain": "retirement-plans", "split": "test", "relevant_doc_ids": ["26877"]}
+{"query_id": "test_01493", "text": "How Do You Get Life Insurance?", "domain": "life-insurance", "split": "test", "relevant_doc_ids": ["26089", "20839", "5664", "845"]}
+{"query_id": "test_00201", "text": "Why Do Car Insurance Rates Go Up?", "domain": "auto-insurance", "split": "test", "relevant_doc_ids": ["12196", "24477"]}
+{"query_id": "test_01081", "text": "How Can I Compare Health Insurance Quotes In Indiana?", "domain": "health-insurance", "split": "test", "relevant_doc_ids": ["25311"]}
+{"query_id": "test_00278", "text": "How Much Is A Medicare Levy Surcharge?", "domain": "medicare-insurance", "split": "test", "relevant_doc_ids": ["17410"]}
+{"query_id": "test_00335", "text": "What Does The Bible Say About Life Insurance?", "domain": "life-insurance", "split": "test", "relevant_doc_ids": ["2199", "23326"]}
+{"query_id": "test_01308", "text": "How Soon Does Life Insurance Payout?", "domain": "life-insurance", "split": "test", "relevant_doc_ids": ["1409", "25832", "10740"]}
+{"query_id": "test_01164", "text": "Which Company Has The Cheapest Car Insurance?", "domain": "auto-insurance", "split": "test", "relevant_doc_ids": ["3512"]}
+{"query_id": "test_01992", "text": "What Is The 403B Retirement Plan?", "domain": "retirement-plans", "split": "test", "relevant_doc_ids": ["1936"]}
+{"query_id": "test_01539", "text": "Can Home Insurance Companies Drop You?", "domain": "home-insurance", "split": "test", "relevant_doc_ids": ["23104", "14218", "4182"]}
+{"query_id": "test_00643", "text": "How Often Do You Pay Homeowners Insurance?", "domain": "home-insurance", "split": "test", "relevant_doc_ids": ["23805", "8011"]}
+{"query_id": "test_00096", "text": "What Do You Need To Know About Life Insurance?", "domain": "life-insurance", "split": "test", "relevant_doc_ids": ["19503", "10337", "23134"]}
+{"query_id": "test_00265", "text": "When To Drop Universal Life Insurance?", "domain": "life-insurance", "split": "test", "relevant_doc_ids": ["26426"]}
