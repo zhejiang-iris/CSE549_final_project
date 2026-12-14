@@ -33,6 +33,8 @@ intent/data/IntentGrasp/
 intent/data/intent_grasp/
 intent/data/bitext_insurance/
 intent/data/insurance_intent.csv
+rag/data/*
+rag/archive/*
 
 # Generated processed datasets
 intent/data/processed/
@@ -45,3 +47,10 @@ intent/artifacts/
 
 # include
 !intent/results/generate_model_summary.py
+# Downloaded/trained model artifacts
+**/final_model/
+**/checkpoints/
+*.safetensors
+pytorch_model*.bin
+*.tar
+*.tar.gz

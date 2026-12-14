@@ -1,0 +1,20 @@
+[
+  {
+    "method": "random",
+    "recall@10": 0.0,
+    "mrr@10": 0.0,
+    "map@10": 0.0,
+    "hit_rate@10": 0.0,
+    "retrieval_seconds": 5.553194011251132e-05,
+    "n_queries": 60
+  },
+  {
+    "method": "bm25",
+    "recall@10": 0.3625,
+    "mrr@10": 0.2860383597883598,
+    "map@10": 0.2122691798941799,
+    "hit_rate@10": 0.5166666666666667,
+    "retrieval_seconds": 0.026077900012023748,
+    "n_queries": 60
+  }
+]

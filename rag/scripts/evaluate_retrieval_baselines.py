@@ -188,7 +188,7 @@ def main():
     )
     parser.add_argument(
         "--split",
-        choices=["dev", "test"],
+        choices=["train", "dev", "test"],
         default="dev",
     )
 

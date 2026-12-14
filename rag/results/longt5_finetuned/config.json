@@ -1,0 +1,18 @@
+{
+  "model": "google/long-t5-tglobal-base",
+  "seed": 42,
+  "train": {
+    "included": 5598,
+    "skipped": 7291
+  },
+  "dev": {
+    "included": 831,
+    "skipped": 1169
+  },
+  "context_budget": 1024,
+  "maximum_input_tokens": 1536,
+  "maximum_target_tokens": 256,
+  "training_context": "BM25 whole-answer retrieval",
+  "filter": "at least one gold answer included in context",
+  "selection_metric": "validation loss on filtered examples"
+}
