@@ -13,3 +13,5 @@ protobuf
 tiktoken
 matplotlib
 rank_bm25
+sentence-transformers==3.4.1
+faiss-cpu

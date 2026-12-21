@@ -21,7 +21,8 @@ if [[ "$LOSS" != "ce" && "$LOSS" != "focal_cb" ]]; then
 fi
 
 module load python3.11-anaconda/2024.02
-cd "$HOME/intent"
+PROJECT_ROOT="$SLURM_SUBMIT_DIR"
+cd "$PROJECT_ROOT/intent"
 source .venv-baseline/bin/activate
 
 export HF_HOME="/scratch/si650f26_class_root/si650f26_class/$USER/huggingface"
@@ -29,7 +30,7 @@ export TOKENIZERS_PARALLELISM=false
 export OMP_NUM_THREADS=4
 
 # Fixed 60-question set created by rag/scripts/prepare_manual_eval.py.
-EVAL_SET="$HOME/rag/data/manual_eval_60_aligned"
+EVAL_SET="$PROJECT_ROOT/rag/data/manual_eval_60_aligned"
 
 hostname
 nvidia-smi

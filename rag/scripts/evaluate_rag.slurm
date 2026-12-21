@@ -21,7 +21,8 @@ case "$MODE" in
 esac
 
 module load python3.11-anaconda/2024.02
-cd "$HOME/rag"
+PROJECT_ROOT="$SLURM_SUBMIT_DIR"
+cd "$PROJECT_ROOT/rag"
 source .venv-rag/bin/activate
 
 export HF_HOME="/scratch/si650f26_class_root/si650f26_class/$USER/huggingface"
@@ -31,7 +32,7 @@ export OMP_NUM_THREADS=4
 EXTRA_ARGS=()
 if [[ "$MODE" == "intent_rag" ]]; then
     EXTRA_ARGS+=(
-      --intent-model "$HOME/intent/results/domains_focal_cb_seed549/final_model"
+      --intent-model "$PROJECT_ROOT/intent/results/domains_focal_cb_seed549/final_model"
     )
 fi
 

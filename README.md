@@ -1,22 +1,7 @@
-## Dataset
-### Intent
-* IntentGrasp: (Dataset) https://huggingface.co/datasets/yuweiyin/IntentGrasp; (Paper) https://arxiv.org/abs/2605.06832
-    * ACID (Amfam Chatbot Intent Dataset)
-        * Dataset: https://github.com/AmFamMLTeam/ACID
-        * Paper: https://ceur-ws.org/Vol-2666/KDD_Converse20_paper_10.pdf
-    * BlendX
-        * Dataset: https://github.com/HYU-NLP/BlendX
-        * Paper: https://aclanthology.org/2024.lrec-main.218.pdf
-    * CLINC (Out-of-Scope Eval)
-        * Dataset: https://github.com/clinc/oos-eval
-        * Paper: https://aclanthology.org/D19-1131.pdf
-* Bitext insurance: (Dataset) https://huggingface.co/datasets/bitext/Bitext-insurance-llm-chatbot-training-dataset
+# Long-Context RAG with Intent Awareness: Insurance Question Answering with Domain-Aware RAG
+Team Members: Sampan Chaudhuri, Zhe Jiang, Sidhant Singh
 
-### RAG
-* InsuranceQA: (Dataset) https://github.com/shuzi/insuranceQA.git
-
-### Instructions
-# Insurance Question Answering with Domain-Aware RAG
+## Introduction
 
 This project investigates whether insurance-domain classification improves retrieval and generated-answer correctness.
 
@@ -38,7 +23,26 @@ Each question is processed independently. The system does not maintain conversat
 
 All modes use the same fine-tuned LongT5 checkpoint. The `intent_rag` classifier predicts six broad insurance domains.
 
-## 1. Setup
+## Dataset
+### Intent
+* IntentGrasp: (Dataset) https://huggingface.co/datasets/yuweiyin/IntentGrasp; (Paper) https://arxiv.org/abs/2605.06832
+    * ACID (Amfam Chatbot Intent Dataset)
+        * Dataset: https://github.com/AmFamMLTeam/ACID
+        * Paper: https://ceur-ws.org/Vol-2666/KDD_Converse20_paper_10.pdf
+    * BlendX
+        * Dataset: https://github.com/HYU-NLP/BlendX
+        * Paper: https://aclanthology.org/2024.lrec-main.218.pdf
+    * CLINC (Out-of-Scope Eval)
+        * Dataset: https://github.com/clinc/oos-eval
+        * Paper: https://aclanthology.org/D19-1131.pdf
+* Bitext insurance: (Dataset) https://huggingface.co/datasets/bitext/Bitext-insurance-llm-chatbot-training-dataset
+
+### RAG
+* InsuranceQA: (Dataset) https://github.com/shuzi/insuranceQA.git
+
+## Instructions
+
+### 1. Setup
 
 Run commands from the repository root using Python 3.11.
 
@@ -55,13 +59,14 @@ python -m pip install \
   accelerate \
   sentence-transformers==3.4.1 \
   faiss-cpu \
+  rank_bm25 \
   scikit-learn \
   pandas numpy matplotlib sentencepiece protobuf
 
 python -m pip check
 ```
 
-### Required model files
+#### Required model files
 
 Obtain the trained checkpoints from the project team or reproduce training below:
 
@@ -74,7 +79,7 @@ The classifier directory must include `intent_labels.json`. The selected classif
 
 Model weights and downloaded datasets are not included in ordinary Git commits.
 
-## 2. Download and prepare InsuranceQA
+### 2. Download and prepare InsuranceQA
 
 ```bash
 mkdir -p rag/data
@@ -105,11 +110,11 @@ rag/data/processed/
 
 InsuranceQA contains 12,889 training, 2,000 validation, and 2,000 test questions. The retrieval documents are answer texts, not full policy PDFs.
 
-## 3. Ask a question interactively
+### 3. Ask a question interactively
 
 The current script accepts a JSONL query file rather than providing a persistent chat loop.
 
-### Enter a question
+#### Enter a question
 
 ```bash
 mkdir -p rag/data/interactive
@@ -119,7 +124,7 @@ python -c 'import json; from pathlib import Path; q=input("Enter an insurance qu
 
 This overwrites only the temporary interactive question file.
 
-### Run the system
+#### Run the system
 
 ```bash
 source .venv-rag/bin/activate
@@ -147,7 +152,9 @@ python rag/src/rag.py \
 
 To run without domain reranking, change `--mode` to `dense_rag` and omit `--intent-model`. For no retrieval, use `llm_only`.
 
-### Display the result
+Each run embeds all 27,413 corpus documents on the CPU before answering, so `dense_rag` and `intent_rag` can take 10–20 minutes per run.
+
+#### Display the result
 
 Run in the same terminal:
 
@@ -174,7 +181,7 @@ The script rebuilds its embedding index on each invocation. For multiple questio
 
 Existing result files are not overwritten. Use a fresh output path for each experiment.
 
-## 4. How domain-guided retrieval works
+### 4. How domain-guided retrieval works
 
 1. DeBERTa predicts the question’s insurance domain.
 2. MiniLM retrieves up to 100 distinct answer candidates.
@@ -193,11 +200,11 @@ Score = 0.8 × scaled dense similarity
 
 The predicted domain affects ranking but is not separately inserted into the generation prompt. This embedding-based reranking is a heuristic, not a guarantee of improved retrieval.
 
-## 5. Reproduce classifier training — optional
+### 5. Reproduce classifier training (optional)
 
 Skip this section if the trained classifier is available.
 
-### Download and combine source data
+#### Download and combine source data
 
 Sources:
 - [IntentGrasp](https://huggingface.co/datasets/yuweiyin/IntentGrasp):
@@ -211,7 +218,7 @@ python intent/data/download_dataset.py
 If the expected Bitext CSV is not already present:
 
 ```bash
-python intent/scripts/download_bitext.py
+python intent/data/download_bitext.py
 ```
 
 Combine the selected examples:
@@ -237,7 +244,7 @@ Source intent labels are mapped to:
 Original source splits are pooled. The training script performs additional
 cleaning and creates a stratified 70/10/20 split with seed 549.
 
-### Train CE and focal-CB
+#### Train CE and focal-CB
 
 Create the fixed evaluation set in Section 7 first; its questions are used
 only for an overlap-exclusion check.
@@ -270,7 +277,7 @@ python intent/scripts/evaluate_intents.py \
 The focal run saves both argmax and offset-adjusted predictions. The final
 integrated classifier was selected using validation results and uses argmax.
 
-## 6. Reproduce LongT5 training — optional
+### 6. Reproduce LongT5 training (optional)
 
 Skip this section if the fine-tuned generator is available.
 
@@ -302,7 +309,7 @@ answer fits within the assembled context.
 The reported run used 5,598 training examples and 831 validation examples,
 with three epochs and validation-loss checkpoint selection.
 
-## 7. Prepare and run the fixed evaluation set
+### 7. Prepare and run the fixed evaluation set
 
 This section prepares system outputs; it does not assign manual ratings.
 
@@ -321,7 +328,7 @@ saves questions and references separately.
 
 Reuse the existing set if already prepared. Do not resample based on results.
 
-### Generate answers locally
+#### Generate answers locally
 
 ```bash
 for MODE in llm_only dense_rag intent_rag; do
@@ -355,45 +362,70 @@ All systems use the same generator and shared evidence-conditioned prompt.
 The LLM-only evidence section is empty, making it an evidence-removal
 ablation of a context-trained generator. 
 
-## 8. Great Lakes 
-The project’s remote layout is:
+#### Evaluate the classifier on the fixed evaluation set
 
-```text
-~/intent/   # classifier code, data, models, .venv-baseline
-~/rag/      # RAG code, data, models, .venv-rag
+`predict_insuranceqa.py` writes predictions in the format read by
+`evaluate_intents.py`; `compare_intent_results.py` prints the comparison table.
+
+```bash
+for LOSS in ce focal_cb; do
+  python intent/scripts/predict_insuranceqa.py \
+    --run-dir "intent/results/domains_${LOSS}_seed549" \
+    --queries rag/data/manual_eval_60_aligned/evaluation_queries.jsonl \
+    --output-dir "intent/results/domains_${LOSS}_seed549_insuranceqa60"
+
+  python intent/scripts/evaluate_intents.py \
+    --run-dir "intent/results/domains_${LOSS}_seed549_insuranceqa60"
+done
+
+python intent/scripts/compare_intent_results.py \
+  --ce-run intent/results/domains_ce_seed549_insuranceqa60 \
+  --focal-run intent/results/domains_focal_cb_seed549_insuranceqa60 \
+  --output-dir intent/results/insuranceqa60_comparison
 ```
 
-The batch scripts use the project’s authorized `si650f26_class` account.
+### 8. Great Lakes 
+Submit the batch scripts from the repository root. Each script uses the
+directory it was submitted from to find `intent/` and `rag/`, and Slurm writes
+the logs to `slurm_logs/` there.
 
-Classifier training, from `~/intent`:
+Classifier training. Each job trains one classifier, evaluates it on the
+combined dataset's test split, and then evaluates it on the 60 InsuranceQA
+questions (end of Section 7). Create `rag/data/manual_eval_60_aligned` before
+submitting:
 
 ```bash
 mkdir -p slurm_logs
-sbatch scripts/train_intent.slurm ce
+sbatch intent/scripts/train_intent.slurm ce
 ```
 
 After completion:
 
 ```bash
-sbatch scripts/train_intent.slurm focal_cb
+sbatch intent/scripts/train_intent.slurm focal_cb
 ```
 
-RAG generation, from `~/rag`, when the batch file is under `scripts/`:
+When both jobs have finished, print the InsuranceQA comparison table:
 
 ```bash
-mkdir -p slurm_logs
-sbatch scripts/evaluate_rag.slurm llm_only
+python intent/scripts/compare_intent_results.py \
+  --ce-run intent/results/domains_ce_seed549_insuranceqa60 \
+  --focal-run intent/results/domains_focal_cb_seed549_insuranceqa60 \
+  --output-dir intent/results/insuranceqa60_comparison
+```
+
+RAG generation:
+
+```bash
+sbatch rag/scripts/evaluate_rag.slurm llm_only
 ```
 
 After each job finishes:
 
 ```bash
-sbatch scripts/evaluate_rag.slurm dense_rag
-sbatch scripts/evaluate_rag.slurm intent_rag
+sbatch rag/scripts/evaluate_rag.slurm dense_rag
+sbatch rag/scripts/evaluate_rag.slurm intent_rag
 ```
-
-If the remote file is directly under `~/rag`, use
-`sbatch evaluate_rag.slurm MODE` instead.
 
 Check jobs:
 
@@ -404,7 +436,7 @@ sacct -j JOB_ID --format=JobID,State,ExitCode,Elapsed
 
 Use the log filenames defined in the batch script.
 
-## 9. Evaluate retrieval
+### 9. Evaluate retrieval
 
 The evaluation scripts can run locally without a GPU.
 
@@ -419,6 +451,10 @@ python rag/scripts/evaluate_retrieval_baselines.py \
   --k 10 \
   --seed 42
 ```
+
+The reported Random/BM25 results are already included in
+`rag/results/retrieval_manual60_aligned`. The script does not overwrite a
+non-empty output directory, so use a new `--output-dir` to rerun it.
 
 Dense and domain-aware rankings:
 
@@ -436,7 +472,7 @@ done
 These calculate retrieval metrics, not generated-answer correctness.
 Retrieval metrics are not applicable to LLM-only.
 
-# Evaluation
+## Evaluation
 
 Do not feed reference answers to the generator. Keep the same questions and
 rubric across systems.
