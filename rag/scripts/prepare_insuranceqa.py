@@ -20,6 +20,8 @@ def load_vocabulary(path):
             if not line:
                 continue
 
+            # Prefer the documented tab separator. Fall back to
+            # whitespace for files whose separator differs.
             fields = line.split("\t", 1)
             if len(fields) != 2:
                 fields = line.split(maxsplit=1)
@@ -108,6 +110,7 @@ def read_queries(path, split, vocabulary, answer_ids):
 
             domain, encoded, gold_field, pool_field = fields
 
+            # Deduplicate answer IDs while preserving their order.
             gold_ids = list(dict.fromkeys(gold_field.split()))
             pool_ids = pool_field.split()
 
@@ -236,7 +239,8 @@ def main():
         for query_id, doc_id, relevance in all_qrels:
             f.write(f"{query_id}\t{doc_id}\t{relevance}\n")
 
-    
+    # Diagnostic only: preserve the supplied splits rather than
+    # silently removing repeated question text.
     split_texts = {}
     for split in ["train", "dev", "test"]:
         with (args.output_dir / f"{split}_queries.jsonl").open(

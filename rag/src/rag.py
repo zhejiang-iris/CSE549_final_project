@@ -8,7 +8,6 @@ from pathlib import Path
 
 import numpy as np
 import torch
-from retrieval_utils import BM25Index, rrf_fuse
 from transformers import (
     AutoTokenizer,
     AutoModelForSeq2SeqLM,
@@ -48,17 +47,6 @@ def parse_args():
         "--embedding-model",
         default="sentence-transformers/all-MiniLM-L6-v2",
     )
-    p.add_argument(
-        "--retrieval", choices=["dense", "hybrid"], default="dense",
-        help="hybrid = dense + BM25 fused with Reciprocal Rank Fusion.",
-    )
-    p.add_argument("--rrf-k", type=int, default=60)
-    p.add_argument(
-        "--cross-encoder", default=None,
-        help="Optional cross-encoder to re-score the top candidates, "
-             "e.g. cross-encoder/ms-marco-MiniLM-L-6-v2.",
-    )
-    p.add_argument("--rerank-depth", type=int, default=30)
     p.add_argument("--chunk-size", type=int, default=128)
     p.add_argument("--overlap", type=int, default=32)
     p.add_argument("--candidate-k", type=int, default=100)
@@ -80,7 +68,6 @@ def parse_args():
     for name in [
         "chunk_size", "candidate_k", "top_k", "document_keywords",
         "context_tokens", "max_input_tokens", "max_new_tokens",
-        "rrf_k", "rerank_depth",
     ]:
         if getattr(args, name) <= 0:
             p.error(f"{name} must be positive.")
@@ -218,14 +205,6 @@ class Retriever:
         self.index = faiss.IndexFlatIP(embeddings.shape[1])
         self.index.add(embeddings)
 
-        self.embeddings = embeddings
-        self.doc_chunk_indices = {}
-        for i, chunk in enumerate(self.chunks):
-            self.doc_chunk_indices.setdefault(chunk["doc_id"], []).append(i)
-        self.bm25 = (
-            BM25Index(documents) if args.retrieval == "hybrid" else None
-        )
-
     def retrieve(self, question):
         length = len(self.embedder.tokenizer(
             question, truncation=False, verbose=False
@@ -259,44 +238,8 @@ class Retriever:
                     break
 
             if len(candidates) >= target or search_k == self.index.ntotal:
-                break
+                return candidates
             search_k = min(search_k * 2, self.index.ntotal)
-
-        if self.bm25 is None:
-            for c in candidates:
-                c["base_score"] = float(
-                    (np.clip(c["dense_score"], -1, 1) + 1) / 2
-                )
-            return candidates
-        return self._fuse(question, embedding[0], candidates, target)
-
-    def _fuse(self, question, query_vector, dense_candidates, target):
-        """Reciprocal Rank Fusion of dense and BM25 document rankings."""
-        by_doc = {c["doc_id"]: c for c in dense_candidates}
-        bm25_ids = self.bm25.search(question, target)
-        fused = rrf_fuse(
-            [[c["doc_id"] for c in dense_candidates], bm25_ids],
-            k=self.args.rrf_k,
-        )[:target]
-
-        top = fused[0][1] if fused else 1.0
-        out = []
-        for doc_id, fused_score in fused:
-            candidate = by_doc.get(doc_id)
-            if candidate is None:  
-                rows = self.doc_chunk_indices[doc_id]
-                sims = self.embeddings[rows] @ query_vector
-                best = int(np.argmax(sims))
-                candidate = {
-                    **self.chunks[rows[best]],
-                    "dense_score": float(sims[best]),
-                }
-            out.append({
-                **candidate,
-                "fusion_score": float(fused_score),
-                "base_score": float(fused_score / top),
-            })
-        return out
 
 
 class Reranker:
@@ -348,10 +291,7 @@ class Reranker:
                 float(np.dot(self.label_vectors[label], vector))
                 if vector is not None else None
             )
-            dense = candidate.get(
-                "base_score",
-                (np.clip(candidate["dense_score"], -1, 1) + 1) / 2,
-            )
+            dense = (np.clip(candidate["dense_score"], -1, 1) + 1) / 2
             score = float(dense)
             if similarity is not None:
                 intent = (np.clip(similarity, -1, 1) + 1) / 2
@@ -371,6 +311,7 @@ def build_prompt(chunks, question):
     context = "\n\n".join(
         f"[Answer {c['doc_id']}]\n{c['text']}" for c in chunks
     )
+    # Shared evidence-conditioned prompt for all three modes.
     prompt = (
         "Answer the question using the context below. "
         "If the context does not contain enough information, "
@@ -423,13 +364,6 @@ def main():
         if args.mode == "intent_rag":
             classifier = IntentModel(args.intent_model)
             reranker = Reranker(documents, classifier, args)
-
-    cross_encoder = None
-    if args.cross_encoder and args.mode != "llm_only":
-        from sentence_transformers import CrossEncoder
-        cross_encoder = CrossEncoder(
-            args.cross_encoder, device=args.device, max_length=512
-        )
 
     setup_seconds = time.perf_counter() - start
     tokenizer = AutoTokenizer.from_pretrained(
@@ -486,20 +420,6 @@ def main():
             start = time.perf_counter()
             ranked = reranker.rerank(candidates, label) if reranker else candidates
             reranking_seconds = time.perf_counter() - start if reranker else 0
-            if cross_encoder is not None and ranked:
-                start = time.perf_counter()
-                head = ranked[:args.rerank_depth]
-                ce_scores = cross_encoder.predict(
-                    [(question, c["text"]) for c in head],
-                    batch_size=32, show_progress_bar=False,
-                )
-                head = [
-                    {**c, "cross_encoder_score": float(sc)}
-                    for c, sc in zip(head, ce_scores)
-                ]
-                head.sort(key=lambda c: -c["cross_encoder_score"])
-                ranked = head + ranked[args.rerank_depth:]
-                reranking_seconds += time.perf_counter() - start
             retrieved = ranked[:args.top_k]
 
             selected = []

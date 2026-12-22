@@ -35,7 +35,10 @@ intent/data/bitext_insurance/
 intent/data/insurance_intent.csv
 rag/data/*
 rag/archive/*
+<<<<<<< HEAD
 rag/slurm_logs/
+=======
+>>>>>>> origin/intent
 
 # Generated processed datasets
 intent/data/processed/

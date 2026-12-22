@@ -1,0 +1,78 @@
+{
+  "dataset": "InsuranceQA V2",
+  "retrieval_setting": "full_corpus",
+  "source_text": "raw variant decoded using V2 vocabulary",
+  "n_documents": 27413,
+  "n_vocabulary_entries": 68580,
+  "mean_document_words": 100.30959763615803,
+  "splits": {
+    "train": {
+      "n_queries": 12889,
+      "n_relevance_pairs": 21325,
+      "mean_relevant_answers": 1.6545115990379393,
+      "domain_counts": {
+        "annuities": 611,
+        "auto-insurance": 1659,
+        "critical-illness-insurance": 107,
+        "disability-insurance": 751,
+        "health-insurance": 1542,
+        "home-insurance": 1340,
+        "life-insurance": 3328,
+        "long-term-care-insurance": 427,
+        "medicare-insurance": 1770,
+        "other-insurance": 29,
+        "renters-insurance": 800,
+        "retirement-plans": 525
+      },
+      "original_solr_pool_contains_any_gold": 8311,
+      "original_solr_pool_hit_rate": 0.644813406780976
+    },
+    "dev": {
+      "n_queries": 2000,
+      "n_relevance_pairs": 3354,
+      "mean_relevant_answers": 1.677,
+      "domain_counts": {
+        "annuities": 95,
+        "auto-insurance": 257,
+        "critical-illness-insurance": 11,
+        "disability-insurance": 96,
+        "health-insurance": 215,
+        "home-insurance": 210,
+        "life-insurance": 529,
+        "long-term-care-insurance": 80,
+        "medicare-insurance": 280,
+        "other-insurance": 4,
+        "renters-insurance": 146,
+        "retirement-plans": 77
+      },
+      "original_solr_pool_contains_any_gold": 1278,
+      "original_solr_pool_hit_rate": 0.639
+    },
+    "test": {
+      "n_queries": 2000,
+      "n_relevance_pairs": 3308,
+      "mean_relevant_answers": 1.654,
+      "domain_counts": {
+        "annuities": 94,
+        "auto-insurance": 249,
+        "critical-illness-insurance": 17,
+        "disability-insurance": 102,
+        "health-insurance": 245,
+        "home-insurance": 201,
+        "life-insurance": 514,
+        "long-term-care-insurance": 89,
+        "medicare-insurance": 251,
+        "other-insurance": 3,
+        "renters-insurance": 140,
+        "retirement-plans": 95
+      },
+      "original_solr_pool_contains_any_gold": 1323,
+      "original_solr_pool_hit_rate": 0.6615
+    }
+  },
+  "exact_question_text_overlap": {
+    "train_dev": 2,
+    "train_test": 6,
+    "dev_test": 1
+  }
+}

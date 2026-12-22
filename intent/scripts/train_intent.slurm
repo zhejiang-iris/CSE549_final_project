@@ -21,13 +21,24 @@ if [[ "$LOSS" != "ce" && "$LOSS" != "focal_cb" ]]; then
 fi
 
 module load python3.11-anaconda/2024.02
+<<<<<<< HEAD
 cd "$HOME/intent"
+=======
+PROJECT_ROOT="$SLURM_SUBMIT_DIR"
+cd "$PROJECT_ROOT/intent"
+>>>>>>> origin/intent
 source .venv-baseline/bin/activate
 
 export HF_HOME="/scratch/si650f26_class_root/si650f26_class/$USER/huggingface"
 export TOKENIZERS_PARALLELISM=false
 export OMP_NUM_THREADS=4
 
+<<<<<<< HEAD
+=======
+# Fixed 60-question set created by rag/scripts/prepare_manual_eval.py.
+EVAL_SET="$PROJECT_ROOT/rag/data/manual_eval_60_aligned"
+
+>>>>>>> origin/intent
 hostname
 nvidia-smi
 
@@ -41,7 +52,11 @@ PY
 
 python -u scripts/train_intent_ablation.py \
   --dataset data/insurance_intent.csv \
+<<<<<<< HEAD
   --exclude-queries data/final_rag_queries.jsonl \
+=======
+  --exclude-queries "$EVAL_SET/model_inputs.jsonl" \
+>>>>>>> origin/intent
   --output-dir "results/domains_${LOSS}_seed549" \
   --loss "$LOSS" \
   --seed 549 \
@@ -50,4 +65,16 @@ python -u scripts/train_intent_ablation.py \
   --eval-batch-size 32
 
 python scripts/evaluate_intents.py \
+<<<<<<< HEAD
   --run-dir "results/domains_${LOSS}_seed549"
+=======
+  --run-dir "results/domains_${LOSS}_seed549"
+
+python scripts/predict_insuranceqa.py \
+  --run-dir "results/domains_${LOSS}_seed549" \
+  --queries "$EVAL_SET/evaluation_queries.jsonl" \
+  --output-dir "results/domains_${LOSS}_seed549_insuranceqa60"
+
+python scripts/evaluate_intents.py \
+  --run-dir "results/domains_${LOSS}_seed549_insuranceqa60"
+>>>>>>> origin/intent
