@@ -1,0 +1,8 @@
+metric,n,mean,std,ci95_low,ci95_high
+faithfulness,0,,,,
+answer_relevancy,0,,,,
+factual_correctness,0,,,,
+semantic_similarity,3,0.7223326536796196,0.12734956625569213,0.6469781221727964,0.8693679688009371
+context_precision,0,,,,
+context_recall,0,,,,
+rubric_correctness,0,,,,

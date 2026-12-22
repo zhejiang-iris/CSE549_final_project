@@ -1,0 +1,4 @@
+domain,faithfulness,answer_relevancy,factual_correctness,semantic_similarity,context_precision,context_recall,rubric_correctness
+auto-insurance,,,,0.6506518700651256,,,
+health-insurance,,,,0.6469781221727964,,,
+life-insurance,,,,0.869367968800937,,,

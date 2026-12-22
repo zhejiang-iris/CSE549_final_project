@@ -1,0 +1,6 @@
+Score 1-5 how correct/useful the ANSWER is for the QUESTION, judged against the GOLD answers.
+1: Off-topic, empty, or just repeats the prompt; shares nothing with the reference.
+2: On the topic but mostly wrong or contradicts the reference; little useful insurance information.
+3: Partly answers the question; some points match the reference but key points are missing or off.
+4: Answers the question and agrees with the reference on the main point; minor omissions or noise.
+5: Fully answers the question and is consistent with the reference; no contradictions.

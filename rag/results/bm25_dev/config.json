@@ -1,0 +1,22 @@
+{
+  "dataset": "InsuranceQA V2",
+  "split": "dev",
+  "retrieval_setting": "full_corpus_answer_retrieval",
+  "n_documents": 27413,
+  "n_queries": 2000,
+  "k": 10,
+  "seed": 42,
+  "limit": null,
+  "bm25_k1": 1.5,
+  "bm25_b": 0.75,
+  "tokenizer": "casefold + regex words",
+  "stopword_removal": false,
+  "stemming": false,
+  "tie_breaking": "corpus position",
+  "random_policy": "uniform sample without replacement per query; equivalent to top-k of a uniform random ranking",
+  "map_denominator": "all known relevant answers",
+  "retrieval_inputs": "question text only",
+  "corpus_sha256": "71a81c9e7838ad00ba13e0692867d5d3bc79ec0f4f80561918b49e66db6a4b45",
+  "query_file_sha256": "188586c329e108563c1eb8016fa55a832b6b4448e4c1fdc238cc844c7391efc1",
+  "evaluation_queries_file": "data/processed/dev_queries.jsonl"
+}

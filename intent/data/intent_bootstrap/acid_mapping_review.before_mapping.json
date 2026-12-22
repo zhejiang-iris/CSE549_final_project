@@ -1,0 +1,2616 @@
+[
+  {
+    "intent_statement": "To add or remove vehicle.",
+    "count": 192,
+    "sample_queries": [
+      {
+        "id": "acid--test--188",
+        "text": "i got rid of my old car so i need to put my new car on insurace"
+      },
+      {
+        "id": "acid--train--202",
+        "text": "need to replace a bike on my insurace"
+      },
+      {
+        "id": "acid--test--325",
+        "text": "How would I go about adding another vehicle to this policy"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To report login errors.",
+    "count": 178,
+    "sample_queries": [
+      {
+        "id": "acid--train--6488",
+        "text": "I am trying to log in and am getting an error"
+      },
+      {
+        "id": "acid--train--6584",
+        "text": "Im having difficulty setting up an account so I can make a payment"
+      },
+      {
+        "id": "acid--test--6481",
+        "text": "I cannot seem to log in it keeps saying something about an error"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To add or remove insurance.",
+    "count": 178,
+    "sample_queries": [
+      {
+        "id": "acid--train--19",
+        "text": "Take my exwife off my auto policy"
+      },
+      {
+        "id": "acid--train--114",
+        "text": "I want to change the driver on my auto policy"
+      },
+      {
+        "id": "acid--train--166",
+        "text": "I would like to remove my daughter to my policy"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To update the lienholder information.",
+    "count": 157,
+    "sample_queries": [
+      {
+        "id": "acid--test--9568",
+        "text": "Please help me remove the lienholder from my policy"
+      },
+      {
+        "id": "acid--test--9608",
+        "text": "how can I delete lienholder from auto policy"
+      },
+      {
+        "id": "acid--test--9609",
+        "text": "Remove lienholder Auto"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To ask for career advice.",
+    "count": 155,
+    "sample_queries": [
+      {
+        "id": "acid--test--2292",
+        "text": "How fast can i join if i get a job here"
+      },
+      {
+        "id": "acid--test--2282",
+        "text": "Any open positions"
+      },
+      {
+        "id": "acid--test--2404",
+        "text": "Is there anything I could be hired for right now"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To speak to the representatives.",
+    "count": 155,
+    "sample_queries": [
+      {
+        "id": "acid--test--9142",
+        "text": "I need to talk to a representaive"
+      },
+      {
+        "id": "acid--test--9222",
+        "text": "I require the assistance of a representative"
+      },
+      {
+        "id": "acid--test--9267",
+        "text": "I need t speak to a representative"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To inquire about changing the life beneficiary.",
+    "count": 154,
+    "sample_queries": [
+      {
+        "id": "acid--test--5559",
+        "text": "Change beneficiary designation"
+      },
+      {
+        "id": "acid--train--5491",
+        "text": "how do I change beneficiaries on my life insurance policy"
+      },
+      {
+        "id": "acid--train--5628",
+        "text": "How to change beneficiary of my life insurance policy now"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To inquire about the auto insurance in Canada.",
+    "count": 147,
+    "sample_queries": [
+      {
+        "id": "acid--test--990",
+        "text": "Is my car still covered if I vacation in Canada"
+      },
+      {
+        "id": "acid--train--918",
+        "text": "Is it expensive to get a driving insurance for the few weeks I would be in Canada"
+      },
+      {
+        "id": "acid--test--987",
+        "text": "Do I need additional insurance for driving in Canada for a few weeks"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To inquire about the declaration page.",
+    "count": 146,
+    "sample_queries": [
+      {
+        "id": "acid--train--3245",
+        "text": "I want to have a copy of my insurance declaration page"
+      },
+      {
+        "id": "acid--train--3182",
+        "text": "Can you give me the declaration page"
+      },
+      {
+        "id": "acid--train--3172",
+        "text": "Copy my dec page please"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To cancel insurance policy.",
+    "count": 146,
+    "sample_queries": [
+      {
+        "id": "acid--train--1974",
+        "text": "cancel polcies"
+      },
+      {
+        "id": "acid--train--2017",
+        "text": "I want to cancel my policies"
+      },
+      {
+        "id": "acid--test--1929",
+        "text": "Can you please cancel my policy"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To inquire about different amounts.",
+    "count": 145,
+    "sample_queries": [
+      {
+        "id": "acid--train--3557",
+        "text": "Why was my bill different this time"
+      },
+      {
+        "id": "acid--train--3498",
+        "text": "Lower my premiuim"
+      },
+      {
+        "id": "acid--train--3598",
+        "text": "I recently changed my coverage parameters on my umbrella policy I noted the statement charged  for paying less than the account balance"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To report an issue: agent not responding.",
+    "count": 145,
+    "sample_queries": [
+      {
+        "id": "acid--test--559",
+        "text": "My agent does not speak to me"
+      },
+      {
+        "id": "acid--test--620",
+        "text": "I want to talk to a human for my questions and agent not talking to me or returning my calls"
+      },
+      {
+        "id": "acid--train--624",
+        "text": "Can you please tell me why an agent has not yet answered me"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To inquire about the auto insurance coverage.",
+    "count": 141,
+    "sample_queries": [
+      {
+        "id": "acid--test--783",
+        "text": "How can I get more detailed information on my auto coverage"
+      },
+      {
+        "id": "acid--train--813",
+        "text": "am i covered in someone elses car"
+      },
+      {
+        "id": "acid--train--823",
+        "text": "does my insurance cover damages to interiors"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To delete the double payment.",
+    "count": 140,
+    "sample_queries": [
+      {
+        "id": "acid--train--3363",
+        "text": "I need to stop a payment in process I paid twice"
+      },
+      {
+        "id": "acid--train--3384",
+        "text": "i have an issue with a double payment"
+      },
+      {
+        "id": "acid--train--3422",
+        "text": "I have piad you guys twice can you refund me"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To inquire about the glass coverage.",
+    "count": 139,
+    "sample_queries": [
+      {
+        "id": "acid--test--4777",
+        "text": "Theres a crack in my windshield is it covered by my policy"
+      },
+      {
+        "id": "acid--train--4846",
+        "text": "My windshield cracked all the way across after being hit by a rock does my policy cover that"
+      },
+      {
+        "id": "acid--test--4880",
+        "text": "does my insurance policy cover glass damage"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To make payments.",
+    "count": 138,
+    "sample_queries": [
+      {
+        "id": "acid--test--6655",
+        "text": "ways to make payment"
+      },
+      {
+        "id": "acid--train--6775",
+        "text": "Id like to make a payment for my car insurance"
+      },
+      {
+        "id": "acid--test--6760",
+        "text": "I need to know how to make a payment"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To inquire about the credit card fee.",
+    "count": 136,
+    "sample_queries": [
+      {
+        "id": "acid--test--2984",
+        "text": "Will I be charged extra for using my credit card"
+      },
+      {
+        "id": "acid--train--3048",
+        "text": "What fee was added when I paid by credit card"
+      },
+      {
+        "id": "acid--test--2981",
+        "text": "Do I have to pay a fee to use my credit card"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To report an issue: can not see farm ranch policy.",
+    "count": 136,
+    "sample_queries": [
+      {
+        "id": "acid--test--2160",
+        "text": "cant see my farm"
+      },
+      {
+        "id": "acid--train--2159",
+        "text": "will you search for my farm insurance policy"
+      },
+      {
+        "id": "acid--test--2078",
+        "text": "can you help me see my farm insurance policy in my account"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To report an issue: can not see the business policy.",
+    "count": 135,
+    "sample_queries": [
+      {
+        "id": "acid--test--1699",
+        "text": "help me i cant see my business policy"
+      },
+      {
+        "id": "acid--train--1725",
+        "text": "why isnt my business policy available online"
+      },
+      {
+        "id": "acid--test--1738",
+        "text": "wheres my business insurance policy"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To inquire about the discounts.",
+    "count": 133,
+    "sample_queries": [
+      {
+        "id": "acid--test--3692",
+        "text": "please tell me of discounts"
+      },
+      {
+        "id": "acid--test--3721",
+        "text": "Till how long is the discount available"
+      },
+      {
+        "id": "acid--test--3683",
+        "text": "Are there any discounts I can use"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To inquire about the policy documents.",
+    "count": 132,
+    "sample_queries": [
+      {
+        "id": "acid--test--7675",
+        "text": "insurance docs please"
+      },
+      {
+        "id": "acid--test--7716",
+        "text": "I want to download my policy documents"
+      },
+      {
+        "id": "acid--test--7789",
+        "text": "Immediately I need my policy documents"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To inquire about ",
+    "count": 131,
+    "sample_queries": [
+      {
+        "id": "acid--test--3850",
+        "text": "Do you have tow trucks"
+      },
+      {
+        "id": "acid--train--3928",
+        "text": "did my roadside help carry over from last years plN"
+      },
+      {
+        "id": "acid--train--3987",
+        "text": "Will you look up whether I have emergency roadside service"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To inquire about the policy coverage.",
+    "count": 127,
+    "sample_queries": [
+      {
+        "id": "acid--test--4429",
+        "text": "My drying machine is leaving my clothes wet can I get it fixed under my policy"
+      },
+      {
+        "id": "acid--train--4405",
+        "text": "there is something i need to know about my insurance"
+      },
+      {
+        "id": "acid--test--4407",
+        "text": "Does my home insurance cover damage from flooding"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To inquire about the insurance card proof.",
+    "count": 126,
+    "sample_queries": [
+      {
+        "id": "acid--train--5196",
+        "text": "How do I get my proof of insurance card"
+      },
+      {
+        "id": "acid--test--5112",
+        "text": "Im in need of proof of insurance"
+      },
+      {
+        "id": "acid--train--5140",
+        "text": "Hoping you can help me get proof of my insurance"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To get a quote.",
+    "count": 126,
+    "sample_queries": [
+      {
+        "id": "acid--test--4656",
+        "text": "need new insurance"
+      },
+      {
+        "id": "acid--test--4737",
+        "text": "How can I get a quote for insurance"
+      },
+      {
+        "id": "acid--test--4716",
+        "text": "GIVE ME SOME QUOTES"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To inquire about the automatic payment schedule.",
+    "count": 125,
+    "sample_queries": [
+      {
+        "id": "acid--train--1262",
+        "text": "Whats the auto pay schedule"
+      },
+      {
+        "id": "acid--test--1245",
+        "text": "What is the date of my automatic payment schedule"
+      },
+      {
+        "id": "acid--test--1263",
+        "text": "It will help if I get to know the auto payment schedule"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To report an issue: can not see the life policy.",
+    "count": 122,
+    "sample_queries": [
+      {
+        "id": "acid--train--6153",
+        "text": "My life insurance isnt included Help"
+      },
+      {
+        "id": "acid--train--6079",
+        "text": "Explain where to look for life policy"
+      },
+      {
+        "id": "acid--test--6048",
+        "text": "where is my life policy information available"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To inquire about the amount due.",
+    "count": 120,
+    "sample_queries": [
+      {
+        "id": "acid--test--683",
+        "text": "Whats due"
+      },
+      {
+        "id": "acid--test--709",
+        "text": "Is there anything that I owe"
+      },
+      {
+        "id": "acid--train--651",
+        "text": "What do I owe on the bill"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To change the payment due date.",
+    "count": 120,
+    "sample_queries": [
+      {
+        "id": "acid--test--8279",
+        "text": "Please help me to update payment due date"
+      },
+      {
+        "id": "acid--train--8326",
+        "text": "I would like to change my payment due date"
+      },
+      {
+        "id": "acid--train--8338",
+        "text": "I would like to change the date that my payment is due"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To change the credit card number.",
+    "count": 120,
+    "sample_queries": [
+      {
+        "id": "acid--train--2943",
+        "text": "I want to change the credit card I have on file"
+      },
+      {
+        "id": "acid--train--2932",
+        "text": "I no longer want to use my current credit card"
+      },
+      {
+        "id": "acid--test--2967",
+        "text": "Switching credit cards"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To reinstate the insurance policy.",
+    "count": 120,
+    "sample_queries": [
+      {
+        "id": "acid--test--8855",
+        "text": "I need to reinstate my insurance coverage"
+      },
+      {
+        "id": "acid--test--8878",
+        "text": "how do I pay my balance and get my policy back"
+      },
+      {
+        "id": "acid--train--8922",
+        "text": "How do I get my policy reinstated"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To add the vehicle property paperless billing.",
+    "count": 118,
+    "sample_queries": [
+      {
+        "id": "acid--train--466",
+        "text": "Can you give me the paperless billing for my car"
+      },
+      {
+        "id": "acid--train--461",
+        "text": "Please add my car to my paperless bill"
+      },
+      {
+        "id": "acid--test--456",
+        "text": "I have an automobile I need to add to paperless billing can you help me"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To update the phone number.",
+    "count": 117,
+    "sample_queries": [
+      {
+        "id": "acid--test--9725",
+        "text": "i need to give my new phone number to my account"
+      },
+      {
+        "id": "acid--train--9780",
+        "text": "What needs to be updated in my account when i get a new phone number"
+      },
+      {
+        "id": "acid--test--9726",
+        "text": "I have a new phone number can you change this on my account"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To stop the paperless billing.",
+    "count": 117,
+    "sample_queries": [
+      {
+        "id": "acid--train--7466",
+        "text": "I want to recieve bills in the mail"
+      },
+      {
+        "id": "acid--test--7404",
+        "text": "What are the ways of canceling online bill"
+      },
+      {
+        "id": "acid--test--7414",
+        "text": "may I cancel online billing"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To check the refund.",
+    "count": 116,
+    "sample_queries": [
+      {
+        "id": "acid--test--8697",
+        "text": "Will my refund check be coming this week"
+      },
+      {
+        "id": "acid--train--8758",
+        "text": "Can I check on the progress of my refund check"
+      },
+      {
+        "id": "acid--train--8839",
+        "text": "how long does it take for the refund to be processed"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To inquire about the health insurance quote.",
+    "count": 115,
+    "sample_queries": [
+      {
+        "id": "acid--train--5069",
+        "text": "If I need health insurance can I purchase that here"
+      },
+      {
+        "id": "acid--test--5035",
+        "text": "Can I buy health insurance online"
+      },
+      {
+        "id": "acid--train--5043",
+        "text": "Quote me for an insurance for health"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To inquire about the bill due date.",
+    "count": 114,
+    "sample_queries": [
+      {
+        "id": "acid--train--1397",
+        "text": "Can you let me know the due date"
+      },
+      {
+        "id": "acid--train--1408",
+        "text": "when is my payment due"
+      },
+      {
+        "id": "acid--train--1393",
+        "text": "I need to know the upcoming date for payment"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To report an issue: the payment is not on time.",
+    "count": 114,
+    "sample_queries": [
+      {
+        "id": "acid--train--8567",
+        "text": "payment grace period"
+      },
+      {
+        "id": "acid--train--8558",
+        "text": "Will I be charge for late payment"
+      },
+      {
+        "id": "acid--test--8506",
+        "text": "So my payment is due on the th or th and i dont get paid till the th i was wondering is there any kind of way my payment date be extended"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To find an agent.",
+    "count": 114,
+    "sample_queries": [
+      {
+        "id": "acid--test--4120",
+        "text": "Where is the nearest agent"
+      },
+      {
+        "id": "acid--test--4070",
+        "text": "Where might the nearest agent be located"
+      },
+      {
+        "id": "acid--test--4031",
+        "text": "locate an agent for me"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To inquire about cashing out the life insurance.",
+    "count": 113,
+    "sample_queries": [
+      {
+        "id": "acid--train--5660",
+        "text": "I want the payment for my life insurance"
+      },
+      {
+        "id": "acid--test--5666",
+        "text": "Any document required for cash out my life insurance policy"
+      },
+      {
+        "id": "acid--test--5654",
+        "text": "Cash out my life insurance policy"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To ask the reasons for cancelling the policy.",
+    "count": 112,
+    "sample_queries": [
+      {
+        "id": "acid--train--9983",
+        "text": "What is the reason for the cancellation of my policy"
+      },
+      {
+        "id": "acid--test--9845",
+        "text": "Can you help me to understand why my policy was cancelled"
+      },
+      {
+        "id": "acid--train--10015",
+        "text": "I have just found out my insurance was cancelled why"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To increase the life insurance.",
+    "count": 110,
+    "sample_queries": [
+      {
+        "id": "acid--train--5802",
+        "text": "What happens when I increase my life insurance"
+      },
+      {
+        "id": "acid--train--5756",
+        "text": "i was thinking of changing my life insurance"
+      },
+      {
+        "id": "acid--train--5795",
+        "text": "What do I have to do to get more life insurance"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To inquire about the combine payments.",
+    "count": 110,
+    "sample_queries": [
+      {
+        "id": "acid--train--2766",
+        "text": "I only want one bill"
+      },
+      {
+        "id": "acid--train--2749",
+        "text": "can I combine multiple insurance payments"
+      },
+      {
+        "id": "acid--train--2773",
+        "text": "I dont like having multiple bills Can I combine and pay once"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To set up the paperless billing.",
+    "count": 108,
+    "sample_queries": [
+      {
+        "id": "acid--train--7274",
+        "text": "online billing set up please"
+      },
+      {
+        "id": "acid--train--7320",
+        "text": "how do i sign up for online billing"
+      },
+      {
+        "id": "acid--train--7349",
+        "text": "i want to set up online billing"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To transfer the account balance.",
+    "count": 107,
+    "sample_queries": [
+      {
+        "id": "acid--test--9361",
+        "text": "How to transfer balance to another account"
+      },
+      {
+        "id": "acid--test--9275",
+        "text": "Can balances be transferred to another account"
+      },
+      {
+        "id": "acid--test--9344",
+        "text": "Can I transfer the balance of my account to another account"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To cancel the automatic payment.",
+    "count": 107,
+    "sample_queries": [
+      {
+        "id": "acid--test--1149",
+        "text": "How do I stop my auto draft"
+      },
+      {
+        "id": "acid--test--1167",
+        "text": "put the automatic payment on hold"
+      },
+      {
+        "id": "acid--train--1197",
+        "text": "How do I turn off auto pay"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To inquire about the billing account number.",
+    "count": 106,
+    "sample_queries": [
+      {
+        "id": "acid--test--1474",
+        "text": "How do I find my billing account number on my bill"
+      },
+      {
+        "id": "acid--test--1488",
+        "text": "find my billing account number"
+      },
+      {
+        "id": "acid--train--1505",
+        "text": "where i want billing account number"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To set up the account.",
+    "count": 105,
+    "sample_queries": [
+      {
+        "id": "acid--train--9087",
+        "text": "How do I create a new account"
+      },
+      {
+        "id": "acid--train--9155",
+        "text": "Can you set me up a login"
+      },
+      {
+        "id": "acid--test--9017",
+        "text": "What do I do to set up an account"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To change the name.",
+    "count": 105,
+    "sample_queries": [
+      {
+        "id": "acid--test--6973",
+        "text": "How long does it take to change my name"
+      },
+      {
+        "id": "acid--train--6986",
+        "text": "id like to change my name on my account"
+      },
+      {
+        "id": "acid--train--6980",
+        "text": "I need to modify my name on the account since I just got married"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To inquire about the operating area.",
+    "count": 105,
+    "sample_queries": [
+      {
+        "id": "acid--train--7202",
+        "text": "Do you sell in multiple states"
+      },
+      {
+        "id": "acid--train--7183",
+        "text": "where you sell insurance"
+      },
+      {
+        "id": "acid--train--7192",
+        "text": "Please tell me where can I buy insurance from"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To inquire about the life insurance refund.",
+    "count": 101,
+    "sample_queries": [
+      {
+        "id": "acid--test--6176",
+        "text": "How will i get my life insurance refund"
+      },
+      {
+        "id": "acid--test--6215",
+        "text": "when i can i get refund on my life policy"
+      },
+      {
+        "id": "acid--train--6240",
+        "text": "Where is my life insurance refund"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To pay the life insurance bills.",
+    "count": 101,
+    "sample_queries": [
+      {
+        "id": "acid--train--7533",
+        "text": "pay my life insurance policy bill"
+      },
+      {
+        "id": "acid--train--7535",
+        "text": "How to pay life insurance"
+      },
+      {
+        "id": "acid--train--7599",
+        "text": "I would like to pay for my life insurance policy but its not online"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To inquire about the mailing address for payment.",
+    "count": 100,
+    "sample_queries": [
+      {
+        "id": "acid--train--6617",
+        "text": "I need to mail my payment whats the address"
+      },
+      {
+        "id": "acid--train--6649",
+        "text": "Please let me know where I can mail my payment"
+      },
+      {
+        "id": "acid--test--6629",
+        "text": "is your HQ the place i should send my pmt"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To inquire about the policy number.",
+    "count": 99,
+    "sample_queries": [
+      {
+        "id": "acid--train--7938",
+        "text": "Where do I locate my policy number"
+      },
+      {
+        "id": "acid--train--7857",
+        "text": "i really need to know my policy number"
+      },
+      {
+        "id": "acid--train--7903",
+        "text": "I need my policy number urgently what is it"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To inquire about Mexico auto insurance.",
+    "count": 98,
+    "sample_queries": [
+      {
+        "id": "acid--train--6855",
+        "text": "Im interested in insuring my car for a trip to Mexico"
+      },
+      {
+        "id": "acid--train--6907",
+        "text": "i need to drive while in mexico and need a car insurance quote"
+      },
+      {
+        "id": "acid--test--6829",
+        "text": "Is car insurance to drive in Mexico expensive"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To change the bank account.",
+    "count": 97,
+    "sample_queries": [
+      {
+        "id": "acid--train--2494",
+        "text": "Brand new bank account to add"
+      },
+      {
+        "id": "acid--train--2511",
+        "text": "MY BANK DETAILS HAVE CHANGED I NEED HELP TO UPDATE THEM"
+      },
+      {
+        "id": "acid--test--2478",
+        "text": "id like to modify my banking information"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To confirm the payment.",
+    "count": 96,
+    "sample_queries": [
+      {
+        "id": "acid--train--8161",
+        "text": "I just scheduled a payment online can you please verify that you see it on your end"
+      },
+      {
+        "id": "acid--test--8140",
+        "text": "Have you received my payment"
+      },
+      {
+        "id": "acid--train--8221",
+        "text": "I was just making sure the payment I scheduled for the th is showing up in your system"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To change the user id.",
+    "count": 96,
+    "sample_queries": [
+      {
+        "id": "acid--train--2674",
+        "text": "How do I get a new userid"
+      },
+      {
+        "id": "acid--test--2602",
+        "text": "Please change my user ID"
+      },
+      {
+        "id": "acid--test--2641",
+        "text": "Id like a different user id"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To update the email.",
+    "count": 96,
+    "sample_queries": [
+      {
+        "id": "acid--test--9491",
+        "text": "How can I set up an updated email address"
+      },
+      {
+        "id": "acid--train--9611",
+        "text": "delete my old email address and add the new one"
+      },
+      {
+        "id": "acid--test--9520",
+        "text": "Help me update my email please"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To inquire about the ride-share coverage.",
+    "count": 94,
+    "sample_queries": [
+      {
+        "id": "acid--test--8934",
+        "text": "Do you have insurances for Lyft drivers"
+      },
+      {
+        "id": "acid--train--9066",
+        "text": "Do you offer insurance for Uber ride share services"
+      },
+      {
+        "id": "acid--train--8984",
+        "text": "I am an Uber diver Would you offer an insurance coverage for it"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To inquire about the one-time payment.",
+    "count": 94,
+    "sample_queries": [
+      {
+        "id": "acid--train--7128",
+        "text": "Submit payment without login"
+      },
+      {
+        "id": "acid--test--7024",
+        "text": "pay without a login"
+      },
+      {
+        "id": "acid--train--7122",
+        "text": "How can I pay without logging into your website"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To inquire about the payment history.",
+    "count": 93,
+    "sample_queries": [
+      {
+        "id": "acid--train--8437",
+        "text": "list all payments I have made"
+      },
+      {
+        "id": "acid--test--8391",
+        "text": "my premium payments history"
+      },
+      {
+        "id": "acid--test--8338",
+        "text": "please show me payment history"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To inquire about the billing department contact.",
+    "count": 90,
+    "sample_queries": [
+      {
+        "id": "acid--test--1600",
+        "text": "Can I send an email to the Billing Dept"
+      },
+      {
+        "id": "acid--test--1590",
+        "text": "How do I go about emailing the billing department"
+      },
+      {
+        "id": "acid--train--1584",
+        "text": "Can you tell me the email address of the Billing Dept"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To report an issue: forgot password.",
+    "count": 89,
+    "sample_queries": [
+      {
+        "id": "acid--test--4201",
+        "text": "How can I get a forgotten password"
+      },
+      {
+        "id": "acid--test--4252",
+        "text": "What is my password"
+      },
+      {
+        "id": "acid--test--4266",
+        "text": "Please help I cant remember my password"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To inquire about the policy trans to rental.",
+    "count": 88,
+    "sample_queries": [
+      {
+        "id": "acid--train--8007",
+        "text": "Hello I need to know if my car insurance covers a Uhaul Rental Thank you Jennifer"
+      },
+      {
+        "id": "acid--train--7993",
+        "text": "Do I need to purchse additional policy in case of renting a car"
+      },
+      {
+        "id": "acid--test--7948",
+        "text": "Does my insurance cover any rental car I may drive"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To inquire about the life insurance policy amount due.",
+    "count": 87,
+    "sample_queries": [
+      {
+        "id": "acid--test--5820",
+        "text": "how much do i still need to pay as due for my life policy"
+      },
+      {
+        "id": "acid--train--5888",
+        "text": "What is the account balance due on my life insurance"
+      },
+      {
+        "id": "acid--test--5847",
+        "text": "How much do I owe for life insurance"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To change the payment process.",
+    "count": 87,
+    "sample_queries": [
+      {
+        "id": "acid--train--8597",
+        "text": "How can I make a payment differently"
+      },
+      {
+        "id": "acid--test--8533",
+        "text": "Change payment process please"
+      },
+      {
+        "id": "acid--train--8637",
+        "text": "I have a bill that is for the time period of May November but I would prefer to pay month to monthis that possible to switch"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To remove the handling fee.",
+    "count": 86,
+    "sample_queries": [
+      {
+        "id": "acid--test--4911",
+        "text": "I dont think its fair that I have a handling fee"
+      },
+      {
+        "id": "acid--test--4896",
+        "text": "Can you explain the handling fee to me"
+      },
+      {
+        "id": "acid--train--4984",
+        "text": "Could you please take away the handling fee that you attached to my account"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To report an issue: forgot user id.",
+    "count": 86,
+    "sample_queries": [
+      {
+        "id": "acid--train--4364",
+        "text": "Help me with my user ID"
+      },
+      {
+        "id": "acid--train--4326",
+        "text": "How can I find what my user ID is"
+      },
+      {
+        "id": "acid--test--4366",
+        "text": "i forgot user id"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To inquire about the prepaid card payment.",
+    "count": 84,
+    "sample_queries": [
+      {
+        "id": "acid--test--8076",
+        "text": "Is it possible to pay with a prepaid card"
+      },
+      {
+        "id": "acid--test--8017",
+        "text": "I would like to use a prepaid credit card to pay my insurance bill"
+      },
+      {
+        "id": "acid--test--8050",
+        "text": "Will I be able to use my Visa preprepaid card"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To report an issue: insurance not available.",
+    "count": 83,
+    "sample_queries": [
+      {
+        "id": "acid--train--5328",
+        "text": "can you tell me if American Family Insurance writes in the state of Mississippi"
+      },
+      {
+        "id": "acid--test--5283",
+        "text": "Do you insure New Yorkers"
+      },
+      {
+        "id": "acid--test--5352",
+        "text": "Do you also insure canadians"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To report an issue: can not see the policy.",
+    "count": 80,
+    "sample_queries": [
+      {
+        "id": "acid--test--2242",
+        "text": "My insurance policy information is missing and I cannot locate it"
+      },
+      {
+        "id": "acid--test--2216",
+        "text": "im trying to view my insurance policy online but I cant find it"
+      },
+      {
+        "id": "acid--test--2268",
+        "text": "The website does not display my policy"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To update the contact information.",
+    "count": 79,
+    "sample_queries": [
+      {
+        "id": "acid--train--9502",
+        "text": "Hi I have a renters insurance policy for an apartment I no longer live in and I also need to change the address on my car insurance policy"
+      },
+      {
+        "id": "acid--train--9523",
+        "text": "update my address"
+      },
+      {
+        "id": "acid--train--9445",
+        "text": "I no longer wish to have the same contact information"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To update the contact information for life insurance.",
+    "count": 78,
+    "sample_queries": [
+      {
+        "id": "acid--train--6341",
+        "text": "Can you help me make a correction to the name on my life policy"
+      },
+      {
+        "id": "acid--train--6344",
+        "text": "Remove the old name on my life policy and fill in the new one"
+      },
+      {
+        "id": "acid--train--6340",
+        "text": "I need to change my life insurance policys contact info"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To inquire about the cancellation fee.",
+    "count": 77,
+    "sample_queries": [
+      {
+        "id": "acid--test--1889",
+        "text": "Whats your charge for policy cancellation"
+      },
+      {
+        "id": "acid--test--1870",
+        "text": "What is the cancellation fee for my policy"
+      },
+      {
+        "id": "acid--train--1901",
+        "text": "I am going to cancel my policy Is there a fee for cancelling early"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To cancel the life insurance policy.",
+    "count": 76,
+    "sample_queries": [
+      {
+        "id": "acid--test--5944",
+        "text": "can i cancel my life policy now"
+      },
+      {
+        "id": "acid--test--5986",
+        "text": "Cancel my life insurane please"
+      },
+      {
+        "id": "acid--test--5963",
+        "text": "Show me steps to cancel my life policy"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To set up the automatic payment.",
+    "count": 74,
+    "sample_queries": [
+      {
+        "id": "acid--test--8672",
+        "text": "My automatic payments need to be set up"
+      },
+      {
+        "id": "acid--train--8679",
+        "text": "need to set up auto pay"
+      },
+      {
+        "id": "acid--train--8686",
+        "text": "arrange automatic payments from my account"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To get a business insurance quote.",
+    "count": 73,
+    "sample_queries": [
+      {
+        "id": "acid--train--4614",
+        "text": "Can you quote me for workers comp insurance"
+      },
+      {
+        "id": "acid--train--4591",
+        "text": "My business needs insurance Can you please get a quote"
+      },
+      {
+        "id": "acid--train--4641",
+        "text": "Do you do insurance policies for business owners"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To log out.",
+    "count": 63,
+    "sample_queries": [
+      {
+        "id": "acid--test--6322",
+        "text": "Help with logging out of account"
+      },
+      {
+        "id": "acid--train--6381",
+        "text": "I need to log out of my account"
+      },
+      {
+        "id": "acid--train--6377",
+        "text": "where is log out button"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To inquire about the international phone number.",
+    "count": 59,
+    "sample_queries": [
+      {
+        "id": "acid--train--7651",
+        "text": "Can I call you if I am overseas"
+      },
+      {
+        "id": "acid--train--7682",
+        "text": "Will you help me to find a non  number to call amfam since I am calling from Germany"
+      },
+      {
+        "id": "acid--test--7623",
+        "text": "I cant use the  number from here help"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To report an issue: forgot email.",
+    "count": 54,
+    "sample_queries": [
+      {
+        "id": "acid--test--4154",
+        "text": "I dont know my email address anymore"
+      },
+      {
+        "id": "acid--train--4202",
+        "text": "Can you please assist me with my email address I cant remember"
+      },
+      {
+        "id": "acid--test--4139",
+        "text": "how do i know what email i used for this account"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To inquire about the letter of experience.",
+    "count": 54,
+    "sample_queries": [
+      {
+        "id": "acid--test--5396",
+        "text": "How do I get an experience letter from you all"
+      },
+      {
+        "id": "acid--train--5453",
+        "text": "I need a verification document stating that Ive had insurance"
+      },
+      {
+        "id": "acid--test--5397",
+        "text": "Hi Abby for our business property insurance account I would like the last  years of loss runs"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To report an issue: can not see the auto insurance policy in the account.",
+    "count": 52,
+    "sample_queries": [
+      {
+        "id": "acid--train--1060",
+        "text": "my auto policy isnt showing up on my account page"
+      },
+      {
+        "id": "acid--train--1087",
+        "text": "Cant find my Auto Insurance Policy"
+      },
+      {
+        "id": "acid--test--1069",
+        "text": "for my Acura and i cannot find a copy online for it"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To ask the other side not to contact me anymore.",
+    "count": 51,
+    "sample_queries": [
+      {
+        "id": "acid--train--3770",
+        "text": "Please remove my name from your companys mailing lists"
+      },
+      {
+        "id": "acid--test--3785",
+        "text": "The mailing list should no longer include my name"
+      },
+      {
+        "id": "acid--test--3776",
+        "text": "Could you unsubscribe me from your email lists"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To inquire about the life insurance policy automatic payment.",
+    "count": 51,
+    "sample_queries": [
+      {
+        "id": "acid--train--5977",
+        "text": "Can I set up auto payment for life insurance"
+      },
+      {
+        "id": "acid--train--5963",
+        "text": "set up auto payments for life insurance policy"
+      },
+      {
+        "id": "acid--train--5944",
+        "text": "Can you set up auto payments for life insurance"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To get an auto insurance quote.",
+    "count": 50,
+    "sample_queries": [
+      {
+        "id": "acid--train--4561",
+        "text": "auto insurance policy prices"
+      },
+      {
+        "id": "acid--test--4505",
+        "text": "car insurance quote"
+      },
+      {
+        "id": "acid--test--4513",
+        "text": "Give car insurance quote"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To inquire about the collections.",
+    "count": 46,
+    "sample_queries": [
+      {
+        "id": "acid--train--2702",
+        "text": "How to make bill payment once receiving call from collection agency"
+      },
+      {
+        "id": "acid--train--2704",
+        "text": "I need to pay a bill that has gone to collections"
+      },
+      {
+        "id": "acid--test--2717",
+        "text": "How can I pay my bills so that collection agency will stops calling"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To ask how much is deductible for the insurance.",
+    "count": 42,
+    "sample_queries": [
+      {
+        "id": "acid--test--3307",
+        "text": "Tell me the deductible for my car insurance"
+      },
+      {
+        "id": "acid--train--3309",
+        "text": "I have an insured car how much is deductible on my policy"
+      },
+      {
+        "id": "acid--train--3294",
+        "text": "If I am in an accident how much will I have to pay before insurance kicks in"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To inquire about the paperless mail.",
+    "count": 40,
+    "sample_queries": [
+      {
+        "id": "acid--train--7515",
+        "text": "Do you know if I can get my paper bills if I sign up for electronic billing"
+      },
+      {
+        "id": "acid--train--7485",
+        "text": "Can I get paperless bills in the mail if I sign up for paperless documents"
+      },
+      {
+        "id": "acid--train--7502",
+        "text": "Can I get both electronic and paper bill"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To confirm the cancellation.",
+    "count": 38,
+    "sample_queries": [
+      {
+        "id": "acid--test--1789",
+        "text": "Who will confirm me the cancellation of policy"
+      },
+      {
+        "id": "acid--train--1817",
+        "text": "I want to confirm cancellation of my car insurance beginning May   and homeowners insurance beginning May"
+      },
+      {
+        "id": "acid--test--1806",
+        "text": "What are the documents required to get the confirmation on cancellation"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To inquire about the phone number.",
+    "count": 38,
+    "sample_queries": [
+      {
+        "id": "acid--train--7632",
+        "text": "What is the phone number for AmFam"
+      },
+      {
+        "id": "acid--test--7564",
+        "text": "Can you please give me the phone number of your company"
+      },
+      {
+        "id": "acid--test--7563",
+        "text": "Will you provide your companys phone number"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To inquire about the operating company.",
+    "count": 34,
+    "sample_queries": [
+      {
+        "id": "acid--test--7224",
+        "text": "How many names are your company listed under"
+      },
+      {
+        "id": "acid--test--7222",
+        "text": "Are you American Family Home Insurance"
+      },
+      {
+        "id": "acid--train--7252",
+        "text": "I was wondering if American Family Life Insurance is your company"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To inquire about payment errors.",
+    "count": 29,
+    "sample_queries": [
+      {
+        "id": "acid--test--8294",
+        "text": "Im trying to make a payment in the app and after i process it it saus its temp unavailable When will payment op on app be working again"
+      },
+      {
+        "id": "acid--train--8351",
+        "text": "Why am I not able to pay with newly added card to payment methods"
+      },
+      {
+        "id": "acid--train--8347",
+        "text": "I was trying to pay my remaining balance and the phone app wont let me"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To inquire about the premium breakdown.",
+    "count": 19,
+    "sample_queries": [
+      {
+        "id": "acid--test--7989",
+        "text": "Can you provide a detailed breakdown of my policy premium"
+      },
+      {
+        "id": "acid--test--7985",
+        "text": "Which one costs more I need to know the price of each one"
+      },
+      {
+        "id": "acid--train--8056",
+        "text": "Where can I get a breakdown showing what I pay for each policy that I have"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To contact the emergency roadside service.",
+    "count": 16,
+    "sample_queries": [
+      {
+        "id": "acid--test--4009",
+        "text": "I have roadside assistance on my policy and have a flat tire who do I contact for someone to come change my tire for me"
+      },
+      {
+        "id": "acid--test--4010",
+        "text": "What number do I call for a tow company"
+      },
+      {
+        "id": "acid--test--4014",
+        "text": "Whats the number or website for the service that schedules the towing"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To send the insurance card.",
+    "count": 15,
+    "sample_queries": [
+      {
+        "id": "acid--train--5288",
+        "text": "No I am not able to print at home I would like them mailed"
+      },
+      {
+        "id": "acid--train--5284",
+        "text": "Can a person get proof of insurance emailed to them on an exsisting auto policy"
+      },
+      {
+        "id": "acid--test--5255",
+        "text": "I need to have some proof of insurance sent to me"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To change the agent.",
+    "count": 14,
+    "sample_queries": [
+      {
+        "id": "acid--train--2468",
+        "text": "I had a question regarding switching agents for my current policies"
+      },
+      {
+        "id": "acid--train--2467",
+        "text": "Hi Rosie I am requesting to transfer agents due to mine no longer being with the company"
+      },
+      {
+        "id": "acid--test--2459",
+        "text": "replace agent"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To inquire about the Dreams foundation.",
+    "count": 14,
+    "sample_queries": [
+      {
+        "id": "acid--train--3833",
+        "text": "apply for dreams foundation grant"
+      },
+      {
+        "id": "acid--train--3830",
+        "text": "What is the contact for chartiable giving"
+      },
+      {
+        "id": "acid--train--3837",
+        "text": "Does the Dreams Foundation support church groups"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To confirm the coverage status.",
+    "count": 13,
+    "sample_queries": [
+      {
+        "id": "acid--test--2848",
+        "text": "I want to know if my policy is still active"
+      },
+      {
+        "id": "acid--test--2843",
+        "text": "Can you tell me if I still have coverage on vin HGESL"
+      },
+      {
+        "id": "acid--train--2859",
+        "text": "Do I still have auto coverage since I moved"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To get a quote on rental insurance.",
+    "count": 11,
+    "sample_queries": [
+      {
+        "id": "acid--test--4752",
+        "text": "Recently I inquired online about rental insurance policy I received a quote for rental insurance but my question is there a bundle package available If so what is the monthly rate Thank you"
+      },
+      {
+        "id": "acid--test--4749",
+        "text": "I would like to get a quote on renters insurance"
+      },
+      {
+        "id": "acid--test--4746",
+        "text": "Renters insurance quote"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To activate the know-your-drive device.",
+    "count": 10,
+    "sample_queries": [
+      {
+        "id": "acid--test--5371",
+        "text": "activate KnowYourDrive device"
+      },
+      {
+        "id": "acid--train--5407",
+        "text": "set up automatic app"
+      },
+      {
+        "id": "acid--train--5409",
+        "text": "how do I activate my KnowYourDrive device"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To add a house to the insurance or policy.",
+    "count": 9,
+    "sample_queries": [
+      {
+        "id": "acid--test--2",
+        "text": "I have an existing policy but we are considering purchasing a vacation home and I had a question regarding insurance"
+      },
+      {
+        "id": "acid--train--5",
+        "text": "I already have policies with you and want to get homeowners insurance"
+      },
+      {
+        "id": "acid--train--1",
+        "text": "I just bought a house and want to add it to the rest of my policies"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To inquire about the gap insurance coverage.",
+    "count": 9,
+    "sample_queries": [
+      {
+        "id": "acid--train--4401",
+        "text": "Can I buy GAP insurance from you"
+      },
+      {
+        "id": "acid--train--4400",
+        "text": "Hey Abby I have taken GAP insurance with my Auto"
+      },
+      {
+        "id": "acid--test--4375",
+        "text": "am i getting charged for gapp ins"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To ask who the agent is.",
+    "count": 9,
+    "sample_queries": [
+      {
+        "id": "acid--train--9905",
+        "text": "I just need the email address of my agent"
+      },
+      {
+        "id": "acid--train--9907",
+        "text": "my agent retired and i forgot who my new agent that was assigned to me is"
+      },
+      {
+        "id": "acid--train--9906",
+        "text": "what is my agents email address"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To print the insurance card.",
+    "count": 9,
+    "sample_queries": [
+      {
+        "id": "acid--train--5275",
+        "text": "need to print proof of insurance"
+      },
+      {
+        "id": "acid--train--5273",
+        "text": "i need to print an insurance card for the volkswagon touareg but cannot find a place to do that on the website"
+      },
+      {
+        "id": "acid--test--5243",
+        "text": "im trying to print my Ins card"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To inquire about the old policy or proof of insurance.",
+    "count": 9,
+    "sample_queries": [
+      {
+        "id": "acid--train--7708",
+        "text": "How can I get a copy of an old proof of insurance card"
+      },
+      {
+        "id": "acid--train--7706",
+        "text": "The policy is no longer current and I cannot view it in my account"
+      },
+      {
+        "id": "acid--train--7709",
+        "text": "I need a copy of an old insurance card"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To inquire about the business insurance.",
+    "count": 9,
+    "sample_queries": [
+      {
+        "id": "acid--train--2458",
+        "text": "We have commercial policies through Am Fam and I was wondering what the process is when the policy renews for Certificates of Insurance to be resent to our customers"
+      },
+      {
+        "id": "acid--test--2450",
+        "text": "what does a business Owners policy cover"
+      },
+      {
+        "id": "acid--train--2456",
+        "text": "I have a billing question about my commercial policy"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To get an auto insurance quote from or for a non-owner.",
+    "count": 8,
+    "sample_queries": [
+      {
+        "id": "acid--train--4576",
+        "text": "Do you sell insurance for non owner for auto"
+      },
+      {
+        "id": "acid--train--4582",
+        "text": "does your company offer car insurance for nonowners"
+      },
+      {
+        "id": "acid--train--4578",
+        "text": "Hi I got a question I just want to know if you guys have nonowners Auto Insurance"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To inquire about or ask for a boat coverage explanation.",
+    "count": 8,
+    "sample_queries": [
+      {
+        "id": "acid--test--1652",
+        "text": "Does boat insurance cover my fishing equipment"
+      },
+      {
+        "id": "acid--train--1653",
+        "text": "boat insurance"
+      },
+      {
+        "id": "acid--train--1656",
+        "text": "What is boat insurance"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To inquire about or ask for a comprehensive coverage explanation.",
+    "count": 8,
+    "sample_queries": [
+      {
+        "id": "acid--test--2834",
+        "text": "What situations does comprehensive coverage kick in"
+      },
+      {
+        "id": "acid--test--2837",
+        "text": "what is comprehensive insurance"
+      },
+      {
+        "id": "acid--train--2850",
+        "text": "How does comprehensive coverage work"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To verify the employment information.",
+    "count": 7,
+    "sample_queries": [
+      {
+        "id": "acid--test--3822",
+        "text": "Who do I talk to to confirm employment"
+      },
+      {
+        "id": "acid--train--3839",
+        "text": "need to confirm employment"
+      },
+      {
+        "id": "acid--train--3843",
+        "text": "need to confirm someone is employed with your company"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To inquire about the know-your-drive device.",
+    "count": 7,
+    "sample_queries": [
+      {
+        "id": "acid--test--5366",
+        "text": "Where can I sign up for Kinow Your Drive"
+      },
+      {
+        "id": "acid--train--5403",
+        "text": "How can I return my device from KnowYourDrive"
+      },
+      {
+        "id": "acid--train--5401",
+        "text": "know your drive program"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To inquire about the new vehicle grace period.",
+    "count": 7,
+    "sample_queries": [
+      {
+        "id": "acid--test--6985",
+        "text": "If I just bought a new car how long is the grace period for adding it to my auto insurance"
+      },
+      {
+        "id": "acid--test--6983",
+        "text": "I bought a new car How long is the grace period before adding it to my policy"
+      },
+      {
+        "id": "acid--train--7020",
+        "text": "How soon should I add my new car to my insurance"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To inquire about or ask for an ATV insurance explanation.",
+    "count": 7,
+    "sample_queries": [
+      {
+        "id": "acid--train--758",
+        "text": "Do you sell insurance for my wheeler"
+      },
+      {
+        "id": "acid--train--757",
+        "text": "What is ATV insruance"
+      },
+      {
+        "id": "acid--test--757",
+        "text": "What comes with my ATV policy"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To edit the billing account name.",
+    "count": 7,
+    "sample_queries": [
+      {
+        "id": "acid--train--1451",
+        "text": "So I want to edit something they let me name"
+      },
+      {
+        "id": "acid--test--1449",
+        "text": "How do I edit my billing account names"
+      },
+      {
+        "id": "acid--train--1455",
+        "text": "Hi I was setting up my paperless billing and I mislabeled my umbrella policy and the auto policy online How can I change that"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To inquire about the salvage vehicle.",
+    "count": 7,
+    "sample_queries": [
+      {
+        "id": "acid--train--9076",
+        "text": "Can I get a quote for a rebuilt car"
+      },
+      {
+        "id": "acid--test--9016",
+        "text": "Hello I have a question Do you offer compcollision on a vehicle with a rebuilt title Looking to buy a new vehicle and wanted to verify"
+      },
+      {
+        "id": "acid--train--9075",
+        "text": "Does American Family insure salvage vehicles"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To change the auto pay date.",
+    "count": 7,
+    "sample_queries": [
+      {
+        "id": "acid--test--2469",
+        "text": "My current automatic payment date isnt working for me How do I change it"
+      },
+      {
+        "id": "acid--test--2467",
+        "text": "How can I change the day of my automatic payments"
+      },
+      {
+        "id": "acid--train--2478",
+        "text": "Can I change my autopay dates online"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To ask for an explanation about the deductible.",
+    "count": 6,
+    "sample_queries": [
+      {
+        "id": "acid--test--3262",
+        "text": "why a deductible"
+      },
+      {
+        "id": "acid--train--3283",
+        "text": "can you please explain to me the term deductible"
+      },
+      {
+        "id": "acid--test--3264",
+        "text": "found a section that talked about a deductible Could you explain this to me"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To inquire about or ask for a liability explanation.",
+    "count": 6,
+    "sample_queries": [
+      {
+        "id": "acid--train--5483",
+        "text": "liability coverage definition"
+      },
+      {
+        "id": "acid--train--5484",
+        "text": "Can you explain to me the coverage called liability"
+      },
+      {
+        "id": "acid--train--5487",
+        "text": "What does liability only cover"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To purchase the rental insurance.",
+    "count": 6,
+    "sample_queries": [
+      {
+        "id": "acid--train--4786",
+        "text": "Can I get renters insurance from you"
+      },
+      {
+        "id": "acid--test--4760",
+        "text": "How can I buy renters insurance"
+      },
+      {
+        "id": "acid--test--4759",
+        "text": "I have to purchase renters ins"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To inquire about the know-your-drive errors.",
+    "count": 6,
+    "sample_queries": [
+      {
+        "id": "acid--test--5384",
+        "text": "Hi I cant insert the Automatic adapter I received in my cars OBD port"
+      },
+      {
+        "id": "acid--train--5422",
+        "text": "Why am I receiving errors when I access KnowYourDrive"
+      },
+      {
+        "id": "acid--train--5416",
+        "text": "Know Your Drive error"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To sign up for the teen safe driver.",
+    "count": 6,
+    "sample_queries": [
+      {
+        "id": "acid--test--9270",
+        "text": "how do I sign my teen up for the Teen safe driver program"
+      },
+      {
+        "id": "acid--train--9335",
+        "text": "qualify Teen Safe Driver program"
+      },
+      {
+        "id": "acid--train--9334",
+        "text": "Do I need to talk to my agent to sign up for Teen Safe Driver"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To inquire about or ask for a RV insurance explanation.",
+    "count": 5,
+    "sample_queries": [
+      {
+        "id": "acid--train--9073",
+        "text": "I mean motorhomes"
+      },
+      {
+        "id": "acid--test--9008",
+        "text": "I have home and auto insurance with you and would like to add a RV that I am in the process of purchasing Is that possible"
+      },
+      {
+        "id": "acid--train--9072",
+        "text": "Why should I get RV ins"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To inquire about the profile.",
+    "count": 5,
+    "sample_queries": [
+      {
+        "id": "acid--test--9963",
+        "text": "I dont know where to find the profile section"
+      },
+      {
+        "id": "acid--test--9962",
+        "text": "Where is my profile section located"
+      },
+      {
+        "id": "acid--train--10029",
+        "text": "Wheres my profile"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To inquire about or ask for a collision coverage explanation.",
+    "count": 5,
+    "sample_queries": [
+      {
+        "id": "acid--test--2673",
+        "text": "What is the purpose of collision coverage"
+      },
+      {
+        "id": "acid--test--2672",
+        "text": "I have collision on my policy but I dont understand it"
+      },
+      {
+        "id": "acid--train--2683",
+        "text": "need to understand collision coverage"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To inquire about the payment time.",
+    "count": 5,
+    "sample_queries": [
+      {
+        "id": "acid--train--8743",
+        "text": "When will I see my payment applied"
+      },
+      {
+        "id": "acid--train--8741",
+        "text": "why does it take so long for my payment to be applied"
+      },
+      {
+        "id": "acid--test--8683",
+        "text": "I made a payment yesterday When will it come out of the bank"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To inquire about or ask for a renters coverage explanation.",
+    "count": 5,
+    "sample_queries": [
+      {
+        "id": "acid--test--8919",
+        "text": "whats renter coverage"
+      },
+      {
+        "id": "acid--test--8916",
+        "text": "What are the benefits of renters"
+      },
+      {
+        "id": "acid--train--8982",
+        "text": "Why should I get renters insurance"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To inquire about the customer service hours.",
+    "count": 5,
+    "sample_queries": [
+      {
+        "id": "acid--test--3120",
+        "text": "Are you available"
+      },
+      {
+        "id": "acid--train--3132",
+        "text": "what time does the customer service department close at this contact number"
+      },
+      {
+        "id": "acid--test--3115",
+        "text": "Do you guys accept calls at anytime"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To inquire about the home-site contact.",
+    "count": 5,
+    "sample_queries": [
+      {
+        "id": "acid--train--5127",
+        "text": "We are trying to get ahold of someone who can assist us with updating the mortgagee clause and information we need for an existing policy through your Homesite Insurance Partnership"
+      },
+      {
+        "id": "acid--train--5129",
+        "text": "Who can I talk to about my policy with Homesite"
+      },
+      {
+        "id": "acid--test--5102",
+        "text": "how do I talk to someone at Homesite"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To inquire about the emergency roadside service reimburse.",
+    "count": 4,
+    "sample_queries": [
+      {
+        "id": "acid--train--10027",
+        "text": "ABOUT A TOW TRUCK reimbursement"
+      },
+      {
+        "id": "acid--test--9954",
+        "text": "How to reimburse the cost of towing"
+      },
+      {
+        "id": "acid--train--10023",
+        "text": "I have a receipt for a tire change What do I do to get reimbursed"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To return the know-your-drive device.",
+    "count": 4,
+    "sample_queries": [
+      {
+        "id": "acid--test--5378",
+        "text": "I want to return my Know Your Drive device"
+      },
+      {
+        "id": "acid--test--5382",
+        "text": "Where should I end my device when Im done with Know Your Drive"
+      },
+      {
+        "id": "acid--train--5414",
+        "text": "How can I give back my Know Your Drive device"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To inquire about or ask for a travel insurance explanation.",
+    "count": 4,
+    "sample_queries": [
+      {
+        "id": "acid--train--9442",
+        "text": "How can I buy travel insurance"
+      },
+      {
+        "id": "acid--test--9374",
+        "text": "How much is travel ins"
+      },
+      {
+        "id": "acid--train--9439",
+        "text": "Hello can I add travel insurance to my existing policy"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To inquire about the DreamKeep rewards.",
+    "count": 4,
+    "sample_queries": [
+      {
+        "id": "acid--test--3799",
+        "text": "What is DreamKeep rewards"
+      },
+      {
+        "id": "acid--test--3802",
+        "text": "What is dream keep rewards"
+      },
+      {
+        "id": "acid--train--3821",
+        "text": "Why should I sign up for the DreamKeep rewards program"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To inquire about the automatic payment minimum balance.",
+    "count": 4,
+    "sample_queries": [
+      {
+        "id": "acid--test--1202",
+        "text": "Im signing up for automatic payments Should I choose min due or acct balance"
+      },
+      {
+        "id": "acid--train--1209",
+        "text": "setting up automatic payments Whats the difference between minimum due and account balance"
+      },
+      {
+        "id": "acid--test--1205",
+        "text": "for setting up automatic payments Whats different between minimum due versus account balance"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To inquire about the DreamKeep rewards errors.",
+    "count": 4,
+    "sample_queries": [
+      {
+        "id": "acid--train--3827",
+        "text": "I cant seem to see my dreamkeep rewards points"
+      },
+      {
+        "id": "acid--train--3826",
+        "text": "DreamKeep rewards access error"
+      },
+      {
+        "id": "acid--train--3828",
+        "text": "Im trying to sign up for Dream Keep rewards by Im having problems"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To inquire about the American star.",
+    "count": 4,
+    "sample_queries": [
+      {
+        "id": "acid--train--638",
+        "text": "advantages of working with an american star agent"
+      },
+      {
+        "id": "acid--train--636",
+        "text": "American star agency means what"
+      },
+      {
+        "id": "acid--test--636",
+        "text": "define American Star"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To inquire about or ask for a flood insurance explanation.",
+    "count": 3,
+    "sample_queries": [
+      {
+        "id": "acid--test--4131",
+        "text": "I already have homeowners insurance with you and want to add flood insurance"
+      },
+      {
+        "id": "acid--train--4155",
+        "text": "flood insurance"
+      },
+      {
+        "id": "acid--train--4158",
+        "text": "Is flood insurance available with Home Insurance"
+      }
+    ],
+    "target_intent": null
+  },
+  {
+    "intent_statement": "To inquire about the UW alumni discount.",
+    "count": 1,
+    "sample_queries": [
+      {
+        "id": "acid--train--9898",
+        "text": "Im a UW Alum Tell me about the discount"
+      }
+    ],
+    "target_intent": null
+  }
+]

@@ -1,0 +1,13 @@
+/home/sidcse/cse549/project/rag/scripts/judge_ragas.py:151: DeprecationWarning: Importing embedding_factory from ragas.embeddings is deprecated. Import directly from ragas.embeddings.base or use modern providers: from ragas.embeddings import OpenAIEmbeddings, GoogleEmbeddings, HuggingFaceEmbeddings
+  emb = embedding_factory("huggingface", args.embedding_model)
+Loaded 60 records | system(s): ['dense_rag']
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 3420.67it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+API call failed on attempt 1 (APITimeoutError)
+Max retries exceeded. Total attempts: 1 (APITimeoutError)
+API call failed on attempt 1 (APITimeoutError)
+Max retries exceeded. Total attempts: 1 (APITimeoutError)
+API call failed on attempt 1 (APITimeoutError)
+Max retries exceeded. Total attempts: 1 (APITimeoutError)
+API call failed on attempt 1 (APITimeoutError)
+Max retries exceeded. Total attempts: 1 (APITimeoutError)

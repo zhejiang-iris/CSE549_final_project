@@ -1,0 +1,4 @@
+query_id,system,domain,question,n_context_chunks,n_references,faithfulness,answer_relevancy,factual_correctness,semantic_similarity,context_precision,context_recall,rubric_correctness,errors
+test_00928,dense_rag,health-insurance,How To Get Cheap Health Insurance?,8,1,1.0,0.8834465338999223,0.0,0.6469781221727964,0.0,0.25,3.0,
+test_00407,dense_rag,life-insurance,What Life Insurance Is The Best To Buy?,9,2,1.0,0.9566617811425736,0.0,0.869367968800937,0.6805555555328703,1.0,4.0,
+test_01164,dense_rag,auto-insurance,Which Company Has The Cheapest Car Insurance?,9,1,1.0,0.7311811891111955,0.0,0.6506518700651256,0.30952380950833336,0.3333333333333333,2.0,

@@ -1,0 +1,57 @@
+.DS_Store
+.idea
+.ipynb_checkpoints
+__pycache__/
+*.egg-info/
+*.pyc
+*.pyo
+*.so
+*.egg
+*.log
+build/
+logs/
+figures/
+intent/results/*
+wandb/
+ckpt/
+backup/
+*_backup/
+*backup.json
+# scripts/
+pretrain_*.sbatch
+
+# Python
+*.py[cod]
+.pytest_cache/
+
+# Virtual environment
+.venv/
+venv/
+
+# Downloaded datasets
+intent/data/IntentGrasp/
+intent/data/intent_grasp/
+intent/data/bitext_insurance/
+intent/data/insurance_intent.csv
+rag/data/*
+rag/archive/*
+rag/slurm_logs/
+
+# Generated processed datasets
+intent/data/processed/
+
+# Trained models and evaluation artifacts
+intent/artifacts/
+
+# Hugging Face caches
+.cache/
+
+# include
+!intent/results/generate_model_summary.py
+# Downloaded/trained model artifacts
+**/final_model/
+**/checkpoints/
+*.safetensors
+pytorch_model*.bin
+*.tar
+*.tar.gz

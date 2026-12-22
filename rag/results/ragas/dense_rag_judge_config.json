@@ -1,0 +1,19 @@
+{
+  "ragas": "0.4.4",
+  "provider": "openai-compatible:https://api.toolkit.umgpt.umich.edu/v1",
+  "judge_model": "gpt-4o-mini",
+  "temperature": null,
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "metrics": [
+    "faithfulness",
+    "answer_relevancy",
+    "factual_correctness",
+    "semantic_similarity",
+    "context_precision",
+    "context_recall",
+    "rubric_correctness"
+  ],
+  "reference_aggregation": "max over gold answers",
+  "n_records": 3,
+  "input_mode": "review_csv (full-doc contexts)"
+}
